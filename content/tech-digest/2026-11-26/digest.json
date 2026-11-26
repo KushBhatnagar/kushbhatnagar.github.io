@@ -1,0 +1,583 @@
+{
+  "issue": {
+    "name": "Digital Dhaba",
+    "subtitle": "Tech Digest",
+    "tagline": "Your quick roadside stop for the week in tech.",
+    "publisher": "Blogs by Kush",
+    "publisherUrl": "https://blogsbykush.com/",
+    "publisherIcon": "https://blogsbykush.com/android-chrome-192x192.png",
+    "heroImage": "assets/digital-dhaba-hero.jpg",
+    "heroAlt": "A kid in glasses reading the Digital Dhaba newspaper beside chai, samosas, tech books and a laptop",
+    "signoff": "That's the week. Chai's on us next week.",
+    "title": "Tech Digest",
+    "date": "November 26, 2026",
+    "dek": "The last 7 days in tech, AI & LLMs",
+    "count": "29 stories from 24 sources"
+  },
+  "topStories": [
+    {
+      "title": "Jensen Huang reinstated as Nvidia CEO",
+      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+      "summary": "The board reversed course within weeks of his resignation, and the stock closed up 31% on the news."
+    },
+    {
+      "title": "Levent Alpöge claims a proof of the Generalized Riemann Hypothesis",
+      "url": "https://alpo.ge/remark.pdf",
+      "summary": "The Anthropic mathematician's Claude-assisted proof comes with Lean code, while a separate human-written GRH claim from Alessandro Masullo is being questioned."
+    },
+    {
+      "title": "Anthropic's Nasdaq debut",
+      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+      "summary": "The largest IPO ever opened well above its $83 price, then slid below it within days as a broader AI sell-off hit."
+    },
+    {
+      "title": "Inkling 2 Mini",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "summary": "An open-weights looped transformer small enough for a laptop leads its size class on agentic coding benchmarks."
+    },
+    {
+      "title": "Ladybird is now in alpha",
+      "url": "https://ladybird.org/posts/alpha/",
+      "summary": "A browser with its own from-scratch engine is finally downloadable for macOS and Linux."
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Inkling 2 Mini",
+          "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+          "source": "thinkingmachines.ai",
+          "body": [
+            {
+              "type": "p",
+              "text": "Thinking Machines released an open-weights looped transformer that runs its middle layers three times per token. It is a 26.4B-parameter mixture-of-experts model with 3.4B active and a ~20GB footprint, so it runs on a laptop. It leads open-weights models under 100B parameters on DeepSWE v1.1 (48.2%) and Vals Index v2.2 (46.5%)."
+            }
+          ],
+          "hn": {
+            "points": "1,488",
+            "url": "https://news.ycombinator.com/item?id=50581260",
+            "comments": "297"
+          }
+        },
+        {
+          "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+          "url": "https://z.ai/blog/glm-5.4",
+          "source": "z.ai",
+          "body": [
+            {
+              "type": "p",
+              "text": "Z.ai's first looped-transformer model reruns a group of weight-shared layers several times, refining hidden states for a deeper network without more parameters. Simon Willison notes it is the second looped model he has seen in a week, which suggests the architecture is catching on."
+            }
+          ],
+          "hn": {
+            "points": "1,179",
+            "url": "https://news.ycombinator.com/item?id=50609685",
+            "comments": "385"
+          },
+          "alsoIn": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "title": "Perplexity and Intelligence",
+          "url": "https://openai.com/index/perplexity-and-intelligence/",
+          "source": "openai.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "OpenAI argues perplexity (next-token prediction loss) should be a shared yardstick for comparing model developers and informing common safety standards. It publishes its own pretraining curve, with log-perplexity of about 0.99 for GPT‑3.5, about 0.91 for GPT‑4 and now below 0.8, a range it ties to new cybersecurity and math capabilities."
+            }
+          ],
+          "hn": {
+            "points": "720",
+            "url": "https://news.ycombinator.com/item?id=50601525",
+            "comments": "453"
+          },
+          "alsoIn": [
+            "OpenAI News",
+            "The Neuron"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research Papers",
+      "type": "papers",
+      "items": [
+        {
+          "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+          "url": "https://huggingface.co/papers/2611.29897",
+          "source": "Peking University",
+          "body": [],
+          "upvotes": "202",
+          "arxiv": "https://arxiv.org/abs/2611.29897",
+          "code": "https://github.com/AIGeeksGroup/MotionMamba2.0",
+          "stars": "34",
+          "inShort": "A Mamba-based diffusion model for controllable humanoid motion that combines local attention, resumable recurrent states and a persistent content memory for distant history. A tailored execution scheme (CUDA Graph replay, fused kernels) speeds up inference.",
+          "whyItMatters": "It controls rollouts of up to 39.52 s accurately and cuts median latency on an RTX 4090 from 1685 ms to 276 ms (6.1×) with identical outputs. It was also demonstrated on a real Unitree G1 robot."
+        },
+        {
+          "title": "WorldLeague: Benchmarking Physical Agency",
+          "url": "https://huggingface.co/papers/2611.30989",
+          "source": "National University of Singapore",
+          "body": [],
+          "upvotes": "136",
+          "arxiv": "https://arxiv.org/abs/2611.30989",
+          "code": "https://github.com/xyangzhou/WorldLeague",
+          "stars": "19",
+          "inShort": "A benchmark of 60 simulated robot tasks that compares vision-language models, vision-language-action models and world-action models by how far each gets toward a physical goal.",
+          "whyItMatters": "Among 13 systems, Claude Fable 5.2 scored highest, completing 13 of 60 goals (28.58/100 mean Interactive Score). Even when VLMs answer the final question correctly, 71.8% of those episodes score zero on actual progress."
+        },
+        {
+          "title": "Rewirable Circuits in Transformers with Loom Attention",
+          "url": "https://huggingface.co/papers/2611.30634",
+          "source": "arXiv",
+          "body": [],
+          "upvotes": "86",
+          "arxiv": "https://arxiv.org/abs/2611.30634",
+          "code": "https://github.com/Caiyun-AI/LoomFormer",
+          "stars": "4",
+          "inShort": "Loom attention lets each head attend over earlier heads' outputs as well as over tokens, rewiring the model's circuits per token. The resulting LoomFormer keeps a second matrix-valued residual stream.",
+          "whyItMatters": "It matches Transformers trained with over 3× the compute for about 2% extra FLOPs. LoomPythia-2.8B matches Pythia-12B zero-shot."
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & Engineering",
+      "type": "articles",
+      "items": [
+        {
+          "title": "XNU Linux: Full OS X GUI Userspace on Linux",
+          "url": "https://github.com/AFK-surf/xnulinux",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "This project builds Apple's open-source XNU kernel as a loadable module inside an unmodified arm64 Linux kernel. macOS processes then run natively beside Linux ones with no hypervisor. On an Apple Silicon Linux VM, macOS 27.2.1 reaches the desktop in 31–48 seconds."
+            }
+          ],
+          "hn": {
+            "points": "628",
+            "url": "https://news.ycombinator.com/item?id=50607261",
+            "comments": "267"
+          }
+        },
+        {
+          "title": "PostgreSQL 19",
+          "url": "https://www.postgresql.org/docs/release/19.0/",
+          "source": "postgresql.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "Postgres 19 adds a REPACK command (with a non-blocking CONCURRENTLY mode) for reclaiming bloat, plan-advice extensions and a WAIT command for read-your-writes consistency on standbys. JIT is now off by default and RADIUS auth is removed. It arrived two months late, which Simon Willison attributes to the flood of AI-reported vulnerabilities."
+            }
+          ],
+          "hn": {
+            "points": "399",
+            "url": "https://news.ycombinator.com/item?id=50569890",
+            "comments": "32"
+          },
+          "alsoIn": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "title": "DreamCoder: Coding harness and IDE from the author of Mastering Emacs",
+          "url": "https://www.masteringemacs.org/article/announcing-dreamcoder",
+          "source": "masteringemacs.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "After 15 months of work, the author of Mastering Emacs is releasing an AI coding harness built as a full IDE, as an alternative to terminal-first agents and look-alike sidebar-chat GUIs. The announcement also traces Lisp and Emacs's place in AI history."
+            }
+          ],
+          "hn": {
+            "points": "290",
+            "url": "https://news.ycombinator.com/item?id=50581110",
+            "comments": "124"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cloud & Infra",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Nvidia Reinstates Jensen Huang as CEO",
+          "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+          "source": "cnbc.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Nvidia's board voted unanimously to bring Huang back, citing input from senior US government officials that his return poses no national security risk. He had resigned earlier this month after reports about his personal relationships and alleged foreign-intelligence ties. The shares closed up 31%, and the independent investigation will continue."
+            }
+          ],
+          "hn": {
+            "points": "2,840",
+            "url": "https://news.ycombinator.com/item?id=50611576",
+            "comments": "3,800"
+          },
+          "alsoIn": [
+            "[Nvidia's announcement](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director)"
+          ]
+        },
+        {
+          "title": "S&P considers Nvidia credit downgrade over governance and 'key man' risks",
+          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "S&P may cut Nvidia from AA to AA-, citing weak executive oversight, no succession planning and reliance on Huang. Because Nvidia backstops neoclouds that lack strong credit, a downgrade could make their debt costlier and lead lenders to demand larger guarantees."
+            }
+          ]
+        },
+        {
+          "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more",
+          "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
+          "source": "AWS News Blog",
+          "body": [
+            {
+              "type": "p",
+              "text": "Lambda's maximum timeout doubled to 30 minutes, the first change since 2018. The same week Lambda gained GPU support, and AWS opened a Local Zone in Bogotá."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Startups & Funding",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Anthropic's Nasdaq debut",
+          "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/",
+          "source": "reuters.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Anthropic priced its IPO at $83 (about a $1.5T valuation), opened at $111.50 and closed day one at $97.17. By day two the Nasdaq had erased its 2026 gains in an AI sell-off, and Anthropic traded below its IPO price in premarket on November 24."
+            }
+          ],
+          "hn": {
+            "points": "1,146",
+            "url": "https://news.ycombinator.com/item?id=50562754",
+            "comments": "2,345"
+          },
+          "alsoIn": [
+            "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading)",
+            "[The Guardian](https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off)"
+          ]
+        },
+        {
+          "title": "Flipkart CEO Kalyan Krishnamurthy to step down next week amid IPO uncertainty",
+          "url": "https://techcrunch.com/2026/11/25/flipkart-ceo-kalyan-krishnamurthy-to-step-down-next-week-amid-ipo-uncertainty/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Krishnamurthy, who led Flipkart through Walmart's $16B acquisition, leaves on December 4. Product and technology chief Balaji Thiagarajan will lead until a successor is named. Walmart reportedly told Flipkart in May to delay its IPO and focus on profitability."
+            }
+          ]
+        },
+        {
+          "title": "Token fraud is here and it's BAD (YouTube)",
+          "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
+          "source": "Simon Willison",
+          "body": [
+            {
+              "type": "p",
+              "text": "ChatPRD founder Claire Vo describes groups looping through free trials and promo codes to get AI usage, then reselling it or using her agent to build Roblox and Fortnite maps. She is ending free trials entirely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "type": "articles",
+      "items": [
+        {
+          "title": "1Password Security Incident",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+          "source": "1password.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "1Password said an attacker got into an employee's corporate account and took some customer information. The company says customer passwords are safe."
+            }
+          ],
+          "hn": {
+            "points": "1,157",
+            "url": "https://news.ycombinator.com/item?id=50644817",
+            "comments": "496"
+          },
+          "alsoIn": [
+            "[TechCrunch](https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/)"
+          ]
+        },
+        {
+          "title": "OpenSSL: Buffer overflow in EVP_EncodeBlock() (CVE-2026-121481, CVSS 9.8)",
+          "url": "https://github.com/openssl/openssl/pull/33652",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "The fix makes EVP_EncodeBlock() reject out-of-contract input lengths, adds a similar guard to EVP_DecodeBlock() and corrects a length check in base64encode() in http_client.c. The pull request also updates the docs and adds tests for zero-length inputs."
+            }
+          ],
+          "hn": {
+            "points": "376",
+            "url": "https://news.ycombinator.com/item?id=50569226",
+            "comments": "346"
+          }
+        },
+        {
+          "title": "Upload2Shell (CVE-2026-125396)",
+          "url": "https://pwn.ai/upload2shell",
+          "source": "pwn.ai",
+          "body": [
+            {
+              "type": "p",
+              "text": "Researchers found a use-after-free in Ghostscript's Type 1 font loader that gives a write-what-where primitive and escapes the -dSAFER sandbox for command execution. Many ordinary upload paths, such as ImageMagick previews or Pillow decoding EPS content named .png, can hand attacker-supplied files to Ghostscript."
+            }
+          ],
+          "hn": {
+            "points": "154",
+            "url": "https://news.ycombinator.com/item?id=50592097",
+            "comments": "77"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Other Tech",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
+          "url": "https://alpo.ge/remark.pdf",
+          "source": "alpo.ge",
+          "body": [
+            {
+              "type": "p",
+              "text": "Anthropic's Alpöge posted a Claude-assisted proof with Lean code, and Lean and Mathlib maintainers have voiced \"full confidence\", though a final statement-match check was still running. Separately, a human-written GRH proof by Alessandro Masullo drew reports of problems found with AI help, and its status is unresolved."
+            }
+          ],
+          "hn": {
+            "points": "2,934",
+            "url": "https://news.ycombinator.com/item?id=50574968",
+            "comments": "2,124"
+          },
+          "alsoIn": [
+            "[Hurried Announcement: Alessandro Masullo GRH](https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/)"
+          ]
+        },
+        {
+          "title": "Ladybird is now in alpha",
+          "url": "https://ladybird.org/posts/alpha/",
+          "source": "ladybird.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "Ladybird's first alpha is downloadable for macOS and Linux on a rolling channel with automatic updates. It runs on its own engine rather than a fork, and the team warns that some sites will break and that it makes no security promises yet. It supports WebDriver and the Firefox DevTools protocol."
+            }
+          ],
+          "hn": {
+            "points": "2,432",
+            "url": "https://news.ycombinator.com/item?id=50614249",
+            "comments": "623"
+          },
+          "alsoIn": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+          "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+          "source": "theguardian.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "In a trial of 61 patients with advanced disease, the KRAS inhibitor daraxonrasib stopped tumour growth in 90% and made tumours undetectable on CT scans in about 8%. 76.6% of patients were alive after a year, versus a typical 40–45% on chemotherapy alone. Doctors say it is not yet a cure and longer studies are needed."
+            }
+          ],
+          "hn": {
+            "points": "1,400",
+            "url": "https://news.ycombinator.com/item?id=50582069",
+            "comments": "333"
+          }
+        }
+      ]
+    }
+  ],
+  "quickHits": [
+    {
+      "title": "The matrix multiplication exponent is nine fourths",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "summary": "OpenAI posted a preprint with this title, drawing over 1,000 points on Hacker News.",
+      "via": null
+    },
+    {
+      "title": "VP ≠ VNP over Every Field",
+      "url": "https://github.com/anthropics/formal-math/tree/main/vp-vnp",
+      "summary": "An internal Claude model found the result, and the paper and its Lean formalization were written by AI with no human mathematician having checked the proof.",
+      "via": null
+    },
+    {
+      "title": "Claude solves two open problems in the physics of black holes",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "summary": "Anthropic reports the result on its research blog.",
+      "via": null
+    },
+    {
+      "title": "Amazon says hackers' AI agents found and exploited a 0-day with little human input",
+      "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
+      "summary": "Agents on the open-source Cairn pentesting framework found a flaw in a medical-imaging app on an East Asian university server.",
+      "via": null
+    },
+    {
+      "title": "FBI reportedly investigating apparent hack of its criminal database",
+      "url": "https://www.bbc.com/news/articles/cvze7de86pk3o",
+      "summary": "US media say the National Crime Information Center, used by federal and local police, may have been breached.",
+      "via": null
+    },
+    {
+      "title": "US SEC's Nvidia probe is examining potential accounting issues",
+      "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
+      "summary": "Sources say the regulator's investigation covers possible accounting problems.",
+      "via": null
+    },
+    {
+      "title": "Sierra raised $1.75B at a $30B valuation",
+      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+      "summary": "The valuation doubled in six months, and Sierra says nearly half of the Fortune 50 are customers.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/november-24-tuesday-22b3"
+      }
+    },
+    {
+      "title": "Palo Alto Networks to buy Applied Compute for $4.5B",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-applied-compute-bringing-secure-open",
+      "summary": "The all-stock deal adds tools for customizing and running open-weight models.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/openai-wants-ai-labs-to-agree-on-limits"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "Make your own call before the AI does",
+      "url": "https://www.theneurondaily.com/p/deepmind-s-new-ai-exam",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "For a low-stakes decision, write your own answer and one reason in a notes app before opening the chat. Then ask the AI for its recommendation without showing yours, and where the two differ, share yours and ask for the best case against it."
+        },
+        {
+          "type": "prompt",
+          "text": "Here is my call and my reason: [your answer + reason]. Make the strongest case against it, then list the facts I should verify before I decide."
+        },
+        {
+          "type": "li",
+          "label": "Why it works",
+          "text": "In a 130-person study, people who committed to an answer first made better decisions than those who got AI help right away or none, likely because a mismatch prompts a second look."
+        }
+      ],
+      "byline": "Hüseyin Hussein Keke, Daniel Eisenhardt and Christian Meske · via The Neuron"
+    }
+  ],
+  "weekend": [
+    {
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Willison turns his AI Engineer Code Summit keynote into a written argument that LLMs and coding agents have had three significant jumps in ability over the past year. He starts from Claude Opus 4.5, released a year ago, as a consequential model."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Progress in AI tools comes in sudden steps, so a tool you wrote off a year ago may deserve a fresh look."
+        }
+      ],
+      "byline": "Simon Willison · essay · 2026"
+    },
+    {
+      "title": "The benchmark where AIs have to lie to win",
+      "url": "https://www.dwarkesh.com/p/clocktower",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Patel had AI models play many matches of the social-deception game Blood on the Clocktower against each other. Watching them bluff, scheme in secret and reason together exposes skills that other benchmarks don't show."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Games with hidden information test improvisation and persuasion that standard question-answer benchmarks miss."
+        }
+      ],
+      "byline": "Dwarkesh Patel · podcast · 2026"
+    }
+  ],
+  "newsletters": [
+    {
+      "publication": "Latent Space",
+      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+      "note": "AI-assisted results from Erdős problems to matrix multiplication bounds"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
+      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
+      "note": "Neon beats Astra and Fable on LiveBench"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+      "note": "Claude's API rewritten in Rust, and agents changing engineering"
+    },
+    {
+      "publication": "The Neuron",
+      "title": "😸 3 Microsoft execs explain their AI plan",
+      "url": "https://www.theneurondaily.com/p/3-microsoft-execs-explain-their-ai-plan",
+      "note": "GitHub model choice and a more personal Copilot"
+    },
+    {
+      "publication": "The Rundown AI",
+      "title": "Three xAI founders want AI to predict the future",
+      "url": "https://www.therundown.ai/articles/three-xai-founders-want-ai-to-predict-the-future",
+      "note": "new venture plus a Copilot how-to"
+    },
+    {
+      "publication": "The Rundown AI",
+      "title": "Cybersecurity gets a $44B merger",
+      "url": "https://www.therundown.ai/articles/cybersecurity-gets-a-44b-merger",
+      "note": "big security consolidation, Nothing's AI mystery product"
+    },
+    {
+      "publication": "TLDR AI",
+      "title": "OpenAI solves matrix math 🔢, SWE-2.1 💻, swarm limitations 🐝",
+      "url": "https://tldr.tech/ai/2026-11-25",
+      "note": "matrix result, new coding model, agent-swarm limits"
+    },
+    {
+      "publication": "Last Week in AI",
+      "title": "Last Week in AI #348 - IPO->Correction, new GPTs and Geminis, Nvidia's Fate",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-348-ipo-correction",
+      "note": "Anthropic's IPO, AI stock correction, Huang's resignation"
+    }
+  ]
+}
