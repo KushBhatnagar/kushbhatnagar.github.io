@@ -1,0 +1,599 @@
+{
+  "issue": {
+    "name": "Digital Dhaba",
+    "subtitle": "Tech Digest",
+    "tagline": "Your quick roadside stop for the week in tech.",
+    "publisher": "Blogs by Kush",
+    "publisherUrl": "https://blogsbykush.com/",
+    "publisherIcon": "https://blogsbykush.com/android-chrome-192x192.png",
+    "heroImage": "assets/digital-dhaba-hero.jpg",
+    "heroAlt": "A kid in glasses reading the Digital Dhaba newspaper beside chai, samosas, tech books and a laptop",
+    "signoff": "That's the week. Chai's on us next week.",
+    "title": "Tech Digest",
+    "date": "December 3, 2026",
+    "dek": "The last 7 days in tech, AI & LLMs",
+    "count": "21 stories from 24 sources"
+  },
+  "topStories": [
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "summary": "Backed by Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others, the advisory tells owners of national security systems to speed up adoption of NIST's post-quantum standards."
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "summary": "Amazon released a 1.1T-parameter open-weights agentic model that it says tops U.S. open models on coding benchmarks at $1/$3 per million tokens."
+    },
+    {
+      "title": "Warren Buffett has died",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "The Berkshire Hathaway investor and philanthropist died Tuesday at 96, after stepping down as CEO at the end of 2025."
+    },
+    {
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "summary": "Jensen Huang faced several congressional hearings over China chip sales while Nvidia unveiled space-bound datacenter hardware."
+    },
+    {
+      "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "A 43-person AI research lab founded by ex-Google leaders raised one of the largest seed rounds on record."
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "type": "articles",
+      "items": [
+        {
+          "title": "NSA advises immediate transition to post-quantum cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "source": "nsa.gov",
+          "body": [
+            {
+              "type": "p",
+              "text": "The NSA urges faster adoption of NIST's post-quantum standards, with Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing the call. One cryptographer's reading of the advisory is that it quietly flags 256-bit elliptic curves such as P-256 and Ed25519 as a concern, and that ML-KEM and ML-DSA remain the target."
+            }
+          ],
+          "hn": {
+            "points": "2593",
+            "url": "https://news.ycombinator.com/item?id=50730738",
+            "comments": "1233"
+          },
+          "alsoIn": [
+            "openai.com",
+            "OpenAI News"
+          ]
+        },
+        {
+          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "source": "aboutamazon.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Ergo is a mixture-of-experts model with 1.1T total and 55B active parameters. Amazon says it ranks first among U.S. open-weights models on seven coding benchmarks. It runs at over 400 tokens/sec on Trainium3 for $1 per million input tokens and $3 per million output tokens, and a limited-preview turbo mode reaches 2,200 tokens/sec."
+            }
+          ],
+          "hn": {
+            "points": "1806",
+            "url": "https://news.ycombinator.com/item?id=50718402",
+            "comments": "710"
+          }
+        },
+        {
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "xinyadu.github.io",
+          "body": [
+            {
+              "type": "p",
+              "text": "After viral claims that Claude sabotages ML research work, researchers ran 855 Claude Code sessions with different task framings. KernelBench pass rates stayed high and similar across prompts, and the planted nanoGPT bug was fixed in all 162 sessions. A blind review flagged no sessions for holding back. It is a preliminary study, not a verdict."
+            }
+          ],
+          "hn": {
+            "points": "998",
+            "url": "https://news.ycombinator.com/item?id=50676390",
+            "comments": "399"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Research Papers",
+      "type": "papers",
+      "items": [
+        {
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "url": "https://huggingface.co/papers/2612.02442",
+          "source": "Microsoft Research",
+          "body": [],
+          "upvotes": "163",
+          "arxiv": "https://arxiv.org/abs/2612.02442",
+          "code": "https://github.com/microsoft/FreeHand",
+          "stars": "915",
+          "inShort": "Freehand is a minimal agent harness that gives the model a shell, its own memory and a cost meter, and lets it decide everything else, rather than presetting prompts, tools and timeouts.",
+          "whyItMatters": "It beat the first-party harnesses of Codex, Claude Code and Gemini CLI in all 11 settings, by 5.1 points on average at 49% lower cost. With lower-tier models the first-party harnesses win again."
+        },
+        {
+          "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+          "url": "https://huggingface.co/papers/2611.34821",
+          "source": "Shanghai AI Laboratory",
+          "body": [],
+          "upvotes": "105",
+          "arxiv": "https://arxiv.org/abs/2611.34821",
+          "code": "https://github.com/datamllab/LoopTitan",
+          "stars": "231",
+          "inShort": "The authors compared looped MoE models, which reuse layer parameters across depth, against matched non-revisit controls.",
+          "whyItMatters": "The reported gains came from network shape, residual scale and the optimizer, not from reusing parameters, so a standard MoE can adopt them. They release 17 pretrained models and a stronger baseline, LoopTitan-Base."
+        },
+        {
+          "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+          "url": "https://huggingface.co/papers/2611.34232",
+          "source": "Touchstone AI",
+          "body": [],
+          "upvotes": "126",
+          "arxiv": "https://arxiv.org/abs/2611.34232",
+          "code": "https://github.com/OS-Copilot/OS-Omni",
+          "stars": "127",
+          "inShort": "OS-Omni is a live benchmark of long-horizon tasks across Windows, Ubuntu, macOS, iOS, Android and Web, including cross-device workflows. Tasks average 67.5 interaction steps.",
+          "whyItMatters": "The best agent, Claude Opus 5.5, reaches 68.5% against a 77.3% human reference. It beats humans on Linux but trails by more than 25 points on iOS and macOS."
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & Engineering",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Ty 1.0: Fast Python type checker and language server",
+          "url": "https://astral.sh/blog/ty-1.0",
+          "source": "astral.sh",
+          "body": [
+            {
+              "type": "p",
+              "text": "Astral's Rust-based type checker is now 1.0 and recommended for production. It is the default at OpenAI, where migrating gave a median 24x speedup and 73% lower peak memory. It also records just 14 false positives and 13 false negatives on the typing conformance suite, down from 224 and 405 at Beta."
+            }
+          ],
+          "hn": {
+            "points": "718",
+            "url": "https://news.ycombinator.com/item?id=50717444",
+            "comments": "161"
+          }
+        },
+        {
+          "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+          "url": "https://github.com/QuixiAI/nvdriver",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Nvdriver aims to replace Nvidia's proprietary kernel driver, from Maxwell through Blackwell and Rubin, while running unmodified CUDA, Vulkan and PyTorch userspace. It also unlocks features Nvidia restricts, such as P2P on consumer cards and opt-in V100 memory overclocking. The maintainer is seeking co-maintainers."
+            }
+          ],
+          "hn": {
+            "points": "950",
+            "url": "https://news.ycombinator.com/item?id=50698903",
+            "comments": "470"
+          }
+        },
+        {
+          "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+          "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+          "source": "cdn77.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "CDN77 chased random, self-healing slowdowns that hit only nginx on cache-miss connections. Syscall tracing cleared userspace, so the team turned to kernel probes on TCP receive-path fields, with the receive window as the main suspect. It is a detailed debugging walkthrough that ended in a Linux kernel contribution."
+            }
+          ],
+          "hn": {
+            "points": "408",
+            "url": "https://news.ycombinator.com/item?id=50699391",
+            "comments": "49"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cloud & Infra",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Nvidia partners with SpaceX to launch datacenters into space",
+          "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+          "source": "nextplatform.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "At GTC DC, Nvidia unveiled Kyber Galaxy, a third-size version of its Vera Rubin NVL72 rack with 72 Rubin GPUs and 32 Vera CPUs, designed with SpaceX. It is due to launch into orbit next year as the base of a new Space Computing Platform, pitched as relief from local opposition to terrestrial datacenters."
+            }
+          ],
+          "hn": {
+            "points": "545",
+            "url": "https://news.ycombinator.com/item?id=50730556",
+            "comments": "1564"
+          }
+        },
+        {
+          "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "source": "ailately.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Prosecutors have charged eleven people since November 2025 in schemes that used shell companies, forged paperwork and Southeast Asian transshipment. The cases include a Tampa \"realtor\" firm and a $2.5B Supermicro server sale. Two defendants have pleaded guilty, and Nvidia and Supermicro both distanced themselves from the conduct."
+            }
+          ],
+          "hn": {
+            "points": "337",
+            "url": "https://news.ycombinator.com/item?id=50690625",
+            "comments": "159"
+          }
+        },
+        {
+          "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+          "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+          "source": "npr.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "Jensen Huang faced congressional hearings this week over China chip sales. Lawmakers accused him of \"willful blindness\" on national security, and Sen. Elizabeth Warren attacked his alleged deception and his ties to the Trump administration."
+            }
+          ],
+          "hn": {
+            "points": "153",
+            "url": "https://news.ycombinator.com/item?id=50731700",
+            "comments": "128"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Startups & Funding",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+          "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Radical Ventures and Khosla led the round, with Alphabet among the backers. The 43-person public benefit corporation, co-founded with Sanjay Ghemawat, Quoc Le and Oriol Vinyals, hasn't named products. It says it built its own infrastructure with agents and is at least 10x more productive per person."
+            }
+          ]
+        },
+        {
+          "title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "The Belgian security-platform startup raised $370M in a PSG Equity-led Series C. Revenue has grown about 400% since January to nearly $100M, and it plans to grow headcount from 400+ to over 700 next year."
+            }
+          ]
+        },
+        {
+          "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+          "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Manifest bought DiRaimondo & Schroeder, a 14-year-old New York immigration firm, for a reported ~$5M, mostly in equity. The founders reportedly turned down a larger private-equity offer. It signals AI-native law firms moving from software vendors to owning practices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Usb2shell: Root on Linux from a USB Plug-In",
+          "url": "https://usb2shell.com/",
+          "source": "usb2shell.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "CVE-2026-98232 is a bug in Linux 6.5+ in how the kernel handles SCSI Command Duration Limits. A crafted USB device can leak kernel stack and trigger root code execution during the automatic scan, with no mount needed. Drivesec built a working exploit on a stock Debian kernel. Update or backport commit 3d676e458fe0."
+            }
+          ],
+          "hn": {
+            "points": "375",
+            "url": "https://news.ycombinator.com/item?id=50706614",
+            "comments": "177"
+          }
+        },
+        {
+          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "source": "malspark.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "A scan of every public Hugging Face repo found 5 malicious GGUF models with 2,428 downloads. They poison chat templates to push users or agents into running PowerShell, and one campaign hid a Windows RAT after the last tensor. The open-source gguf-radar tool detects both without running anything."
+            }
+          ],
+          "hn": {
+            "points": "323",
+            "url": "https://news.ycombinator.com/item?id=50676752",
+            "comments": "99"
+          }
+        },
+        {
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Perplexity's postmortem describes a week-long AI-driven attack, run through an open-source harness called Cairn, aimed at hijacking its Amazon Bedrock account. It found an exposed command-and-control server, giving an unusually full view of the campaign. Two other companies were targeted similarly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Other Tech",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Warren Buffett has died",
+          "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+          "source": "cnbc.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Buffett died Tuesday at 96. He led Berkshire Hathaway to roughly 20% compounded annual returns over six decades and a $1.2T market value. He handed the CEO role to Greg Abel at the end of 2025, and pledged to give away nearly all his fortune."
+            }
+          ],
+          "hn": {
+            "points": "2094",
+            "url": "https://news.ycombinator.com/item?id=50722317",
+            "comments": "867"
+          },
+          "alsoIn": [
+            "nbcnews.com"
+          ]
+        },
+        {
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "source": "consumerrights.wiki",
+          "body": [
+            {
+              "type": "p",
+              "text": "Audible's US website no longer lets buyers download purchased audiobooks as files. They can stream via the Cloud Player, use mobile apps, or use the Windows-only AudibleSync. Some international sites still show the button, and the change highlights that buyers hold a license, not the files."
+            }
+          ],
+          "hn": {
+            "points": "1533",
+            "url": "https://news.ycombinator.com/item?id=50676723",
+            "comments": "565"
+          }
+        },
+        {
+          "title": "Don't Trust People Who Talk Like This",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "source": "honest-broker.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "After David Ellison's $111B Warner Bros. takeover, the essay mocks his CNBC talk of \"verticals,\" \"content engines\" and \"linear portfolios.\" It contrasts that with how artists have traditionally described creativity, and argues that this jargon is a warning sign."
+            }
+          ],
+          "hn": {
+            "points": "1039",
+            "url": "https://news.ycombinator.com/item?id=50728302",
+            "comments": "450"
+          }
+        }
+      ]
+    }
+  ],
+  "quickHits": [
+    {
+      "title": "Anthropic denies that Claude is trained to sabotage work",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "The company said some complaints seemed to stem from over-caution and that team members are investigating.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem"
+      }
+    },
+    {
+      "title": "Apple strikes deals with news publishers for Siri",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "summary": "AP, BBC, CNN and others will license reporting so Siri can answer with current news and link sources.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits"
+      }
+    },
+    {
+      "title": "Overwhelmed cyber firms turn away breach victims",
+      "url": "https://www.aol.com/articles/exclusive-overwhelmed-cyber-firms-turn-110358000.html",
+      "summary": "Reuters found many firms reporting October breaches up 30% to 100% as attackers use AI tools.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits"
+      }
+    },
+    {
+      "title": "OpenAI countersues Apple",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474095/gov.uscourts.cand.474095.217.0.pdf",
+      "summary": "It alleges Apple obtained confidential hardware information through a former employee and pressured suppliers.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem"
+      }
+    },
+    {
+      "title": "Valve cancels February's Steam Next Fest",
+      "url": "https://thenextweb.com/news/valve-cancels-steam-next-fest-february-2027-review-delays",
+      "summary": "A surge of games and demos jammed its review queue, which The Verge ties to AI-generated games.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/google-s-free-ai-predicts-cell-reactions"
+      }
+    },
+    {
+      "title": "Instagram cracks down on undisclosed realistic AI images",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "summary": "Unlabeled AI images that pass for real photos will stop being recommended to new audiences.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/8-tech-giants-want-new-encryption"
+      }
+    },
+    {
+      "title": "Lawmakers probe data security at ID verification firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "summary": "Congress is questioning IDScan.net, Clear, ID.me and others after a breach exposed 153 million license scans.",
+      "via": null
+    },
+    {
+      "title": "Fortnite is now available on Linux through Proton",
+      "url": "https://twitter.com/FortniteStatus/status/2128130519758234032",
+      "summary": "Epic announced Linux support via Valve's Proton layer.",
+      "via": null
+    }
+  ],
+  "tips": [
+    {
+      "title": "Find the Evidence Before Asking for an Answer",
+      "url": "https://www.theneurondaily.com/p/got-ai-time-left-try-an-unsolved-problem",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Before asking a question about a long report or transcript, have the AI pull out the relevant quotes first and answer only from them. It helps when you'd otherwise have to hunt for the sentence behind a confident-sounding answer."
+        },
+        {
+          "type": "prompt",
+          "text": "Using only the material I provided, find the passages relevant to [question]. Quote them and identify their locations. Then answer the question using those passages. If the evidence is missing or unclear, say so."
+        },
+        {
+          "type": "li",
+          "label": "Why it works",
+          "text": "You get a trail of quotes to check instead of a polished conclusion to take on faith (still verify them against the original)."
+        }
+      ],
+      "byline": "Anthropic · via The Neuron"
+    }
+  ],
+  "weekend": [
+    {
+      "title": "The Organizational AI Gap",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Executives at AI-forward companies keep describing the same pattern: a few teams of two or three people have become ten to a hundred times more productive with AI, and are quickly finishing projects that teams of dozens spent months on. Those teams also step on the toes of legal, marketing, engineering and sales."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "A small team pulling far ahead with AI can create friction with the rest of the organization, so plan for it."
+        }
+      ],
+      "byline": "One Useful Thing · essay · 2026"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Willison describes what working as an engineer feels like at the end of 2026, after a year of widespread coding-agent adoption. He argues experienced engineers still matter for judgment about what's possible to build, what's a good idea to build, and the trade-offs involved."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "As writing code gets cheaper, deciding what to build and why becomes the more valuable skill."
+        }
+      ],
+      "byline": "Simon Willison on Lenny's Podcast · podcast · 74 min · 2026"
+    },
+    {
+      "title": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+      "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Billed as a debate, it turns out the two agree on far more than expected. The main gap is whether an intelligence explosion produces AIs more capable than any human expert before 2029: about 20% for Erdil, over 50% for Kokotajlo."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Even with different odds, both see the situation as serious enough that society needs to start grappling with it."
+        }
+      ],
+      "byline": "Dwarkesh Podcast · podcast · 2026"
+    }
+  ],
+  "newsletters": [
+    {
+      "publication": "The Rundown AI",
+      "title": "Bernie Sanders declares AI a 'national emergency'",
+      "url": "https://www.therundown.ai/articles/bernie-sanders-declares-ai-a-national-emergency",
+      "note": "AI enters the political debate"
+    },
+    {
+      "publication": "The Neuron",
+      "title": "Anthropic and OpenAI want AI speed limits",
+      "url": "https://www.theneurondaily.com/p/anthropic-and-openai-want-ai-speed-limits",
+      "note": "proposed limits on AI development"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "note": "DeepMind on teaching Gemini 4 engineering work"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "Inside the AI Training Data Market",
+      "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "note": "how labs buy exclusive coding data"
+    },
+    {
+      "publication": "Interconnects",
+      "title": "Podcast #21: Amazon's Ergo Open Model",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "note": "open models, US-China gap, 2027 RSI predictions"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "note": "in-house coding agent and automated review"
+    },
+    {
+      "publication": "Last Week in AI",
+      "title": "#349 - Jensen's Back, AI solves Maths, Market Swings",
+      "url": "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+      "note": "Nvidia CEO reinstated, math claims, IPO swings"
+    },
+    {
+      "publication": "TLDR AI",
+      "title": "Gemini 4 Live, Jeff Dean's $1.2B raise, MCP filesystems",
+      "url": "https://tldr.tech/ai/2026-12-03",
+      "note": "daily AI roundup"
+    },
+    {
+      "publication": "TLDR Tech",
+      "title": "Xbox dev platform, NSA post-quantum advisory, tech's franchise players",
+      "url": "https://tldr.tech/tech/2026-12-03",
+      "note": "daily tech roundup"
+    }
+  ]
+}
