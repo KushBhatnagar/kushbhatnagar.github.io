@@ -465,6 +465,14 @@ Format: `HH:MM [Phase N] change — detail`
   external links, comments). Contact: kush@blogsbykush.com (Kush).
 - `CLAUDE.md`, STATUS and `docs/RESEARCH_NOTES.md` updated for no ads.
 
+## 2026-12-04 — Duplicate Digital Dhaba issue 2026-12-04 removed
+- GitHub dropped-then-delayed the Thursday 2026-12-03 Digital-Dhaba schedule: no run by 22:00 IST, so the issue was built
+  by hand (22:29 IST, emailed 22:34 IST). The three scheduled runs then started more than a day late (Fri 01:34 IST
+  onwards); the first saw no "today" issue and built `2026-12-04`, a near-copy, published it here and booked its Kit email
+  (broadcast 27448459) for Thu 2026-12-10 07:00 IST. Kush is cancelling that broadcast in Kit.
+- Removed `content/tech-digest/2026-12-04/`. Root cause fixed in Digital-Dhaba PR #8: scheduled runs build only on
+  Thursday (IST) and only if no issue from the last 5 days exists; a push that only deletes an issue publishes nothing.
+
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
 - **Assets kept under `/assets/...`** (plan proposed `/images/...`) — avoids breaking indexed image/CV URLs.
