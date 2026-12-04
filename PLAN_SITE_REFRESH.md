@@ -4,7 +4,7 @@ Follow-on to the Jekyll → Hugo migration (see `CHANGELOG_HUGO_MIGRATION.md`).
 Work happens on a feature branch → PR into `main` → merge = deploy. (Before go-live on 2026-10-04 PRs went into
 `hugo-migration`; that branch was retired on 2026-10-05.)
 
-## ▶ STATUS — where we left off (updated 2026-11-19, AdSense removed; Terms & Privacy rewritten)
+## ▶ STATUS — where we left off (updated 2026-12-04, duplicate Tech Digest issue removed)
 
 **🚀 LIVE on Hugo since 2026-10-04** (PR #2). Phases 0–4, Learning Notes and the three writing skills are all done.
 Work flow now: feature branch → PR into `main` → merge = deploy (~2 min). PRs #1–#42 hold the history. Only branch: `main` (+ standing temp branch `claude/adoring-thompson-o24o0b` for small changes: never delete, restart from `main` after each merge (Kush, 2026-10-17)).
@@ -25,6 +25,7 @@ Work flow now: feature branch → PR into `main` → merge = deploy (~2 min). PR
 | Search Console | ✅ Sitemap submitted, indexing requested for all pages (2026-10-05); Google updates titles over days–weeks |
 
 **Open items**
+0. Digital Dhaba 2026-12-03: GitHub delayed the schedule; built by hand, then a late run built a duplicate 2026-12-04 (removed, see changelog 2026-12-04). Kush to cancel Kit broadcast 27448459 ("Digital Dhaba — December 4, 2026", booked for Thu 2026-12-10 07:00 IST) before it sends.
 000. **Repo visibility (revisit later, Kush 2026-10-24):** this repo is public; Kush's worry is others copying his work
    (not the HP name). Options discussed: **A** GitHub Pro (~$4/month, check price) + make this repo private, nothing else
    changes; **B** free: private source repo builds and pushes only the finished HTML to this public repo; **C** free: host on
