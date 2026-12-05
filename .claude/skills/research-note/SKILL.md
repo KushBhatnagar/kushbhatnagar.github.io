@@ -28,7 +28,8 @@ copy, `draft: true` until Kush approves, links + build check) still applies.
    - `title`: the research file's `#` headline (already plain language). Keep it unless Kush asks.
    - `date`: today (publishing day; the Sunday letter picks posts by date). `researched`: the folder date.
    - `source` / `source_url`: the original story. `digest`: `/tech-digest/<issue date>/` if it came from an issue
-     that exists in `content/tech-digest/`.
+     that exists in `content/tech-digest/` and carried the story on or before the research date (search the issues'
+     `digest.json`). That issue page then links back to the note automatically. Leave it empty if unsure.
    - `summary` (≤140 chars), `description` (140–160, main keyword), `tags` (2–4, reuse existing first).
 3. **Body, in this order:**
    1. The label shortcode: `{{</* research-label */>}}` (renders "Researched and written with Claude, read and

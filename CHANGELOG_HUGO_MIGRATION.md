@@ -503,6 +503,10 @@ Format: `HH:MM [Phase N] change — detail`
   the other 8 are dated before that week, so they're never emailed.
 - PR #49 merged (Kush). Follow-up: decide-first's Nadella line now links to the Pragmatic Engineer piece (Kush's link);
   `docs/RESEARCH_NOTES.md` status table, new decisions and 3 open gaps; `CLAUDE.md` "Four skills".
+- PR #50 merged. Then (Kush: "go with your suggestions"): `layouts/tech-digest/single.html` "Research notes from this issue"
+  strip (notes whose `digest` = the issue; `$` escaped for replaceRE); `digest` on ai-money (10-15), outages/Fireworks
+  (11-12), Google AI answers (11-19); `layouts/home.html` keeps Research notes out of "Recent posts". Skill, CLAUDE.md,
+  docs/RESEARCH_NOTES.md updated.
 
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
