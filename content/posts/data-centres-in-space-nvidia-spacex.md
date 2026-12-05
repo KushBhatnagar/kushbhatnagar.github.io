@@ -1,7 +1,7 @@
 ---
 title: "Why Nvidia and SpaceX want to put data centres in space"
 date: 2026-12-05
-draft: true
+draft: false
 ShowToc: true
 categories: ["research-notes"]
 tags: ["ai infrastructure", "data centres", "space"]

@@ -39,7 +39,7 @@ Work flow now: feature branch → PR into `main` → merge = deploy (~2 min). PR
    and **Sahayak stealth-month** Build Log (`/build-log/sahayak-stealth-month-what-15-posts-taught-me/`). Sunday letter 2026-11-08 should
    carry all three: check it arrives.
 0. **Research notes built 2026-12-05** (`/research-notes/`, skill `/research-note`, plan `docs/RESEARCH_NOTES.md`). First note
-   `/research-notes/data-centres-in-space-nvidia-spacex/` (draft until Kush approves). Pick one at a time.
+   `/research-notes/data-centres-in-space-nvidia-spacex/` published 2026-12-05 (Kush); in the Sunday letter 2026-12-06. Pick one at a time.
 1. Blog PR #28 and Digital-Dhaba PR #2 merged 2026-10-13 (new times on main in both repos). Watch: Digital Dhaba
    Thu 2026-10-15 arrives 07:00 IST (Actions: build run around 00:30 IST, log "Scheduling for Thu … 07:00 IST"); Sunday letter
    2026-10-18 arrives 09:00 IST (posts dated 11–17 Oct).
