@@ -481,6 +481,7 @@ Format: `HH:MM [Phase N] change — detail`
   research date, Digital Dhaba link, optional Anthropic disclosure.
 - New landing `content/research-notes.md` (`/research-notes/`); Sunday letter label "Research Note".
 - First note `content/posts/data-centres-in-space-nvidia-spacex.md` from `research/2026-12-05/…` (draft).
+- PR #47 merged (section live, note still draft); then Kush: "publish" → `draft: false` (same day), for the 2026-12-06 Sunday letter.
 - Pages updated per the plan: homepage Tech Digest card, About, Subscribe, Tech Digest intro, site description,
   `/terms/` (How I use AI), `BLOG_WRITING_RULES.md` §5, `CLAUDE.md`, `docs/NEWSLETTER.md`, `docs/RESEARCH_NOTES.md`.
 
