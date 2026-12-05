@@ -86,7 +86,7 @@ HUGO_ENVIRONMENT=production hugo --gc --minify   # production build → public/
 
 ## Writing skills (Kush, 2026-10-03)
 
-Three skills, one per post type, all bound by **`.claude/BLOG_WRITING_RULES.md`**:
+Four skills, one per post type, all bound by **`.claude/BLOG_WRITING_RULES.md`**:
 `/breakdown-post` (comic PDF + conversation), `/learning-note` (Kush's notes + source link),
 `/build-log-entry` (Kush's build notes), plus `/research-note` (2026-12-05: publishes a Digital-Dhaba research file as a labelled Research note, the one exception to "Kush's words"). They **assemble Kush's words into the template**; they never write
 his takeaway / "one thing", never invent numbers, treat Claude-written research files as reference only,

@@ -501,6 +501,8 @@ Format: `HH:MM [Phase N] change — detail`
 - Older notes kept as written (Kush): pre-✅/⚠️ format, their "What to watch next" as of the research date.
 - Sunday letter 2026-12-06 checked with the script's own `pick`: data centres (5 Dec) + decide-first (30 Nov) only;
   the other 8 are dated before that week, so they're never emailed.
+- PR #49 merged (Kush). Follow-up: decide-first's Nadella line now links to the Pragmatic Engineer piece (Kush's link);
+  `docs/RESEARCH_NOTES.md` status table, new decisions and 3 open gaps; `CLAUDE.md` "Four skills".
 
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.

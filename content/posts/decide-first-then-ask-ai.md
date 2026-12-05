@@ -127,7 +127,7 @@ This is **the writer's reading, not a published finding**. The studies used diff
 
 ## Why it matters now
 - AI is often there before we've formed our own view. This habit costs little to try on small decisions.
-- It fits Satya Nadella's point about software engineering after cheap code, where checking AI's work becomes the hard part. Your own first answer gives you something to compare with the AI's.
+- It fits [Satya Nadella's point about software engineering after code becomes cheap](https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes), where checking AI's work becomes the hard part. Your own first answer gives you something to compare with the AI's.
 - The [26 Nov Digital Dhaba issue](/tech-digest/2026-11-26/) raises a similar question on a much bigger scale: an AI-written maths proof that no human mathematician had checked.
 
 ## Sources
