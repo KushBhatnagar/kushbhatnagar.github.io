@@ -485,6 +485,23 @@ Format: `HH:MM [Phase N] change — detail`
 - Pages updated per the plan: homepage Tech Digest card, About, Subscribe, Tech Digest intro, site description,
   `/terms/` (How I use AI), `BLOG_WRITING_RULES.md` §5, `CLAUDE.md`, `docs/NEWSLETTER.md`, `docs/RESEARCH_NOTES.md`.
 
+## 2026-12-05 — Research notes backfill: 9 posts from 11 older Digital-Dhaba research files
+- Kush's list, converted with the `/research-note` rules; **dates = the research folder dates** (in sync with Digital Dhaba):
+  2026-09-27 stripe-buys-openrouter · 2026-09-29 attention-is-all-you-need · 2026-10-08 giant-open-weight-models ·
+  2026-10-17 ai-money-openai-revenue-anthropic-ipo · 2026-10-22 dark-ai-private-ai-chat · 2026-11-19
+  google-ai-answers-cut-clicks-all-about-berlin · 2026-11-30 decide-first-then-ask-ai.
+- Merged (Kush): 2026-10-23 claude-duet-personal-ai-agents + why-big-tech-launches-same-thing-at-once →
+  `personal-ai-agents-and-copycat-launches` (two parts; duplicate timeline, Muse chart, Thurrott quote, OpenClaw,
+  "research preview" term and one source kept once). 2026-11-13 → `outages-and-fireworks-breach-one-failure-many-victims`
+  from **three** files (Kush chose to include fireworks-ai-breach-notion-chat-transcripts, which the comparison note is
+  built on); the comparison note's evidence bullets that repeat Part 1 are summarised in one paragraph.
+- Removed private sections ("Good angles", "For an Insights from Others post", "framework:"), rewrote Claude's "I",
+  private-repo links → public `/tech-digest/<date>/` (8 Oct, 26 Nov); the 30 Nov note's link to the unpublished Nadella
+  research note became plain text. Anthropic disclosure on the AI-money and personal-agents posts.
+- Older notes kept as written (Kush): pre-✅/⚠️ format, their "What to watch next" as of the research date.
+- Sunday letter 2026-12-06 checked with the script's own `pick`: data centres (5 Dec) + decide-first (30 Nov) only;
+  the other 8 are dated before that week, so they're never emailed.
+
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
 - **Assets kept under `/assets/...`** (plan proposed `/images/...`) — avoids breaking indexed image/CV URLs.
