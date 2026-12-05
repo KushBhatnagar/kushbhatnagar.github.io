@@ -12,7 +12,7 @@ under everything; building and explaining are two things that come out of it ("A
 Often explaining."). **Tech Digest** (learn, weekly, Claude-curated), **Build Log** (learn + build, in public),
 **Concept Breakdown** (learn + explain, comics; formerly "ML Made Easy"), **Learning Notes** (learn + explain, Kush's own notes on sources).
 Learning Notes and Build Log entries start from `archetypes/` (templates from Sahayak `content/*-PLAN.md`). Older series `mlops` and `bookshelf` stay live but are off the nav.
-Planned (decided 2026-10-23, not built): **Research notes**, selected Digital-Dhaba research explainers, see `docs/RESEARCH_NOTES.md`.
+**Research notes** (learn, Claude-written, labelled; built 2026-12-05): selected Digital-Dhaba research explainers, made with `/research-note`; see `docs/RESEARCH_NOTES.md`.
 Roadmap and checklist: **`PLAN_SITE_REFRESH.md`**.
 
 ## ▶ Start here (new session)
@@ -88,7 +88,7 @@ HUGO_ENVIRONMENT=production hugo --gc --minify   # production build → public/
 
 Three skills, one per post type, all bound by **`.claude/BLOG_WRITING_RULES.md`**:
 `/breakdown-post` (comic PDF + conversation), `/learning-note` (Kush's notes + source link),
-`/build-log-entry` (Kush's build notes). They **assemble Kush's words into the template**; they never write
+`/build-log-entry` (Kush's build notes), plus `/research-note` (2026-12-05: publishes a Digital-Dhaba research file as a labelled Research note, the one exception to "Kush's words"). They **assemble Kush's words into the template**; they never write
 his takeaway / "one thing", never invent numbers, treat Claude-written research files as reference only,
 leave `draft: true`, and run `scripts/check_links.py` + a build. **No LinkedIn copy anywhere**: LinkedIn
 posts are generated in Sahayak from the finished post.
@@ -110,7 +110,7 @@ Kit Free Plan replaces Mailchimp. Signup forms: `layouts/_partials/newsletter_fo
    Digital-Dhaba `weekly-digest.yml` (backups 02:30/04:30 only if today's issue is missing); the email is booked in Kit for 07:00.
 2. **Weekly letter**, Sunday 09:00 IST → `.github/workflows/weekly-roundup.yml` (`scripts/kit_weekly_roundup.py`) runs 00:30 IST
    (backups 02:30/04:30, deduped by subject) and books Kit for 09:00: every post dated the previous Sunday–Saturday
-   (Concept Breakdown, Build Log, Learning Notes) in one email; none → no email. Sunday's own posts go next week.
+   (Concept Breakdown, Build Log, Learning Notes, Research notes) in one email; none → no email. Sunday's own posts go next week.
    Why early: GitHub cron isn't exact (dropped 2026-10-08, 6.5 h late 2026-10-11); Kit's scheduled send is.
 No per-post emails. Switches are repo variables (`KIT_ROUNDUP_ENABLED`, `KIT_DIGEST_ENABLED`, `KIT_SEND`,
 `KIT_TEST_TAG_ID` = test mode). Setup: `docs/NEWSLETTER.md`. Mailchimp list: audited with
@@ -125,6 +125,7 @@ content/
   posts/<slug>/index.md           # page bundles: comic posts with slide-*.webp, <slug>.pdf, cover.jpg
   concept-breakdown.md            # category landings at custom URLs, backed by
   build-log.md learning-notes.md  #   layouts/category-landing.html (grid: true → thumbnail cards)
+  research-notes.md               #   (also a category landing: /research-notes/)
   tech-digest/_index.md           # Tech Digest archive (layouts/tech-digest/list.html)
   tech-digest/<date>/             # one bundle per Digital Dhaba issue (layouts/tech-digest/single.html)
   mlops-playground.md my-bookshelf-chronicles.md   # live, off-nav
@@ -135,6 +136,7 @@ layouts/
   _shortcodes/carousel.html       # LinkedIn-style slide carousel (bundle slide-* resources)
   _shortcodes/transcript.html     # collapsed "Read this comic as text" block (SEO + accessibility)
   _shortcodes/subscribe.html      # newsletter form inside content
+  _shortcodes/research-label.html # "written with Claude, checked by Kush" box atop Research notes
   _partials/
     home_info.html                # homepage intro, CTAs, pillars, latest breakdown cards
     post_card.html thumbnail.html # thumbnail cards (WebP via Hugo image processing)
@@ -151,7 +153,7 @@ scripts/kit_send_digest.py        # Digital Dhaba email, Thursday 07:00 IST
 scripts/kit_weekly_roundup.py     # Sunday weekly letter: posts dated the previous Sun–Sat, booked for 09:00 IST
 .github/workflows/weekly-roundup.yml  # cron for the weekly letter (Sun 00:30 IST + backups; Kit sends 09:00)
 layouts/home.postsjson.json       # /posts.json (posts only, no Tech Digest), read by the weekly letter
-archetypes/learning-note.md build-log.md  # `hugo new --kind learning-note content/posts/<slug>.md`
+archetypes/learning-note.md build-log.md research-note.md  # `hugo new --kind learning-note content/posts/<slug>.md`
 docs/NEWSLETTER.md                # Kit setup, switches, moving the audited Mailchimp list
 docs/kit/email-template.html      # minimal Kit email template
 docs/TECH_DIGEST.md               # Tech Digest pipeline + one-time setup
@@ -160,6 +162,7 @@ docs/tech-digest/publish-to-blog.yml  # workflow to copy into Digital-Dhaba
 .claude/skills/breakdown-post/    # Concept Breakdown body (comic PDF + conversation)
 .claude/skills/learning-note/     # Learning Note from Kush's notes + source
 .claude/skills/build-log-entry/   # Build Log entry from Kush's build notes
+.claude/skills/research-note/     # Research note from a Digital-Dhaba research file (Claude-written, labelled)
 scripts/check_links.py            # link checker used by the skills
 .github/workflows/hugo.yml        # deploy to GitHub Pages via Actions (prod build)
 _migration/*.py                   # one-off Jekyll→Hugo converters (kept for audit; their Jekyll inputs are gone)

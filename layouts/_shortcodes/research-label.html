@@ -1,0 +1,12 @@
+{{- /* {{< research-label >}} — top-of-page label for Research notes (Claude-written, picked and checked by Kush).
+       Reads front matter: researched (date), digest (/tech-digest/<date>/), anthropic_disclosure (bool). */ -}}
+{{- $p := .Page }}
+<aside class="research-label" aria-label="About this research note">
+  <p><strong>Researched and written with Claude, read and checked by Kush.</strong>
+  {{- with $p.Params.researched }} Researched on {{ (time .).Format "2 January 2006" }}; details may have changed since.{{ end }}
+  {{- with $p.Params.digest }} Found via <a href="{{ . }}">Digital Dhaba</a>.{{ end }}</p>
+  {{- if $p.Params.anthropic_disclosure }}
+  <p>Claude is made by Anthropic, which appears in this story.</p>
+  {{- end }}
+  <p class="research-label-more">What Research notes are: <a href="/research-notes/">about this section</a>. My own takes are in <a href="/learning-notes/">Learning Notes</a>.</p>
+</aside>

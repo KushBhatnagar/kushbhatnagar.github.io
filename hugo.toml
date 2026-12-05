@@ -37,7 +37,7 @@ ignoreFiles = ["transcript\\.txt$"]
 [params]
   env = "production"
   title = "Blogs by Kush"
-  description = "Kush Bhatnagar, Technical PM, learns, builds and explains AI in plain words: a weekly AI digest, a build log and comic-style concept breakdowns."
+  description = "Kush Bhatnagar, Technical PM, learns, builds and explains AI in plain words: a weekly AI digest, research notes, a build log and comic-style concept breakdowns."
   keywords = ["AI product management", "Generative AI", "AI agents", "Machine Learning", "Product Management"]
   author = "Kush Bhatnagar"
   DateFormat = "January 2, 2006"
@@ -97,7 +97,7 @@ I lead an enterprise AI platform by day and build my own AI products after hours
       step = "Learn"
       name = "Tech Digest"
       url = "/tech-digest/"
-      text = "Digital Dhaba every Thursday: what's happening in AI and tech, and why it matters."
+      text = "Digital Dhaba every Thursday: what's happening in AI and tech, and why it matters, plus Research notes on the biggest stories."
     [[params.homeInfoParams.pillars]]
       step = "Learn + Build"
       name = "Build Log"

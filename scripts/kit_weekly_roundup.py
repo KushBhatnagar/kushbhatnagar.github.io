@@ -31,6 +31,7 @@ LABELS = {
     "concept-breakdown": "Concept Breakdown",
     "build-log": "Build Log",
     "learning-notes": "Learning Note",
+    "research-notes": "Research Note",
 }
 
 
