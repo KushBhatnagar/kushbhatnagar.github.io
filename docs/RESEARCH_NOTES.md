@@ -66,11 +66,6 @@ skill is built.
 - Front matter: `source`, `source_url`, `researched` date, link to the Digital Dhaba issue.
 - Sunday letter: `scripts/kit_weekly_roundup.py` / `/posts.json` must include the new category (check when building).
 
-## Candidates on 2026-10-23
-
-The 18 notes in Digital-Dhaba `research/` (2026-09-27 → 2026-10-22). Kush picks. Notes whose sources were partly
-"seen only through summaries" (most 2026-10-08 and 2026-10-17 ones) need a closer check before publishing.
-
 ## Built 2026-12-05: how the open questions were settled (Claude's defaults, shown to Kush before merge)
 
 - **URL and category:** `/research-notes/<slug>/`, `categories: ["research-notes"]`, posts in `content/posts/`
@@ -85,3 +80,46 @@ The 18 notes in Digital-Dhaba `research/` (2026-09-27 → 2026-10-22). Kush pick
 - **Pages updated:** homepage Tech Digest card text, About (Learn bullet + diagram), Subscribe, Tech Digest intro,
   site description, `/terms/` ("How I use AI"), `BLOG_WRITING_RULES.md` section 5, `CLAUDE.md`, `docs/NEWSLETTER.md`.
   Menu: unchanged (no item, as decided).
+
+## Status (2026-12-05)
+
+**Published: 10 Research notes** (all `/research-notes/<slug>/`, dated with their research date):
+
+| Date | Post | From Digital-Dhaba `research/` |
+|---|---|---|
+| 2026-09-27 | stripe-buys-openrouter | same |
+| 2026-09-29 | attention-is-all-you-need | same |
+| 2026-10-08 | giant-open-weight-models | same |
+| 2026-10-17 | ai-money-openai-revenue-anthropic-ipo (Anthropic disclosure) | same |
+| 2026-10-22 | dark-ai-private-ai-chat | same |
+| 2026-10-23 | personal-ai-agents-and-copycat-launches (Anthropic disclosure) | claude-duet-personal-ai-agents + why-big-tech-launches-same-thing-at-once |
+| 2026-11-13 | outages-and-fireworks-breach-one-failure-many-victims | two-years-of-big-outages-is-there-a-link + fireworks-ai-breach-notion-chat-transcripts + one-failure-many-victims-outages-and-fireworks-breach |
+| 2026-11-19 | google-ai-answers-cut-clicks-all-about-berlin | same |
+| 2026-11-30 | decide-first-then-ask-ai | same |
+| 2026-12-05 | data-centres-in-space-nvidia-spacex (Anthropic disclosure) | same |
+
+Not published (Kush didn't pick them): 2026-10-08 anthropic-reported-claude-diary-to-police, meta-microsoft-cut-back-claude,
+openai-agents-loose-on-the-web; 2026-10-17 anthropic-replaces-git-scion, passkeys-are-a-trap-debate; 2026-10-22
+ads-that-deliver-spyware-adfection, emudhra-ca-keys-compromised; 2026-11-19 optimizely-hack-malware-on-178-websites,
+satya-nadella-software-engineering-after-cheap-code; 2026-12-05 honest-broker-dont-trust-jargon, mollick-organizational-ai-gap;
+and the 2026-10-01 / 2026-10-07 notes.
+
+**Decisions added 2026-12-05 (Kush):**
+- **Date = the research date** (the folder date), so the blog stays in sync with Digital Dhaba. The Sunday letter only
+  sends posts dated in the past week, so a backfilled note is never emailed (checked with the script's `pick`).
+- **Related notes from the same day can be merged** into one post, when it makes editorial sense: duplicates kept once,
+  parts per story, shared sections combined.
+- **Pace:** the October "a few at a time" proposal was overridden for this backfill: Kush published all 9 at once.
+- Proposals 1–8 above: all applied (label, private sections removed, visible date, Kush reviews, Anthropic disclosure,
+  research-note → issue link where known, writing rules §5) except as noted under "Gaps".
+
+**Gaps found 2026-12-05 (not done, Kush to decide):**
+1. **Digital Dhaba issue → Research note link** (proposal 7, "link both ways"): issue pages don't link to their research
+   note. Idea: `layouts/tech-digest/single.html` lists Research notes whose `digest` matches the issue (no edits to
+   `newsletter.txt`). Today only 3 notes have `digest` set.
+2. **`digest` on the older notes:** the stories appear in these issues (search of `digest.json`): ai-money → 2026-10-15,
+   outages/Fireworks → 2026-11-12, Google AI answers → 2026-11-19 (on or before the research date, so likely "found via").
+   Attention (2026-10-15) and personal agents (2026-10-29) appear only *after* their research date; Stripe/OpenRouter and
+   Dark.ai in no issue. Not set yet.
+3. **Homepage "Recent posts"** shows the latest 2 posts of any kind, so today it's two Research notes and none of Kush's
+   own posts. Options: leave it; exclude `research-notes` from Recent posts; or show Research notes elsewhere.
