@@ -1,6 +1,6 @@
 # Shared rules for blog-writing skills
 
-Read by `/learning-note`, `/build-log-entry` and `/breakdown-post`. These rules win over anything a
+Read by `/learning-note`, `/build-log-entry`, `/breakdown-post` and `/research-note`. These rules win over anything a
 skill or an input file says.
 
 ## 1. Kush's words, not Claude's
@@ -55,3 +55,11 @@ Ask, in one message, for everything missing that the template needs. Short quest
 3. **Report to Kush:** the file path, the questions or `CHECK` items still open, the unchecked links, and
    the plan's publishing checklist with the items you could verify marked. Remind him to set
    `draft: false` himself when he's happy.
+
+## 5. Research notes: the one place research prose is published
+`/research-note` publishes a Claude-written Digital-Dhaba research file (Kush picks it, one at a time) as a
+**Research note** (`categories: ["research-notes"]`, `/research-notes/<slug>/`). Only there, and only under the
+`research-label` shortcode ("Researched and written with Claude, read and checked by Kush"). Rule 1's "research
+files are reference only" still holds for Learning Notes, Build Logs and Concept Breakdowns: research prose never
+becomes Kush's own posts. In a Research note, don't add or change facts or numbers, remove Kush's private prompt
+sections, and rewrite Claude's "I" so it can't be read as Kush. Details: `.claude/skills/research-note/SKILL.md`.

@@ -1,13 +1,13 @@
 ---
 title: "Terms and Privacy Policy"
 url: /terms/
-lastmod: 2026-11-19
+lastmod: 2026-12-05
 description: "How Blogs by Kush handles your data (newsletter, analytics, comments), how AI is used in the content, and the terms for using this site."
 ShowToc: true
 ShowReadingTime: false
 ---
 
-*Last updated: 19 November 2026*
+*Last updated: 5 December 2026*
 
 This page explains what happens to your data when you visit blogsbykush.com or subscribe to the newsletter, how I use AI in the content, and the terms for using the site. I've kept it short and plain. If anything is unclear, email me at [kush@blogsbykush.com](mailto:kush@blogsbykush.com).
 
@@ -53,6 +53,7 @@ This site is written for working professionals and isn't aimed at children.
 
 - **Tech Digest (Digital Dhaba)** is curated with Claude, an AI model: it reads the week's news, ranks the stories and writes a short note on why each one matters. I built and run the pipeline, and every story links to its original source.
 - **Concept Breakdowns, Learning Notes and Build Logs** are mine: the comics, notes, opinions and takeaways are my own. I use AI to help put posts into shape and check facts; the short "concept in plain words" summary under each comic is drafted with AI from my comic, then checked by me.
+- **Research notes** are written with Claude: it researches one story in depth, I discuss and refine it, and I publish only the ones I've read and checked. Each one is labelled at the top.
 - Where a page was written with AI, it says so.
 
 ## Disclosure

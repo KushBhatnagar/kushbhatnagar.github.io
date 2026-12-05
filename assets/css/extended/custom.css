@@ -307,6 +307,18 @@
 .carousel-count { font-size: 0.85rem; color: var(--secondary); min-width: 3rem; text-align: center; }
 .carousel-caption { margin-top: 0.4rem; text-align: center; font-size: 0.85rem; }
 
+/* ---- Research note label (layouts/_shortcodes/research-label.html) ---- */
+.post-content .research-label {
+  border-left: 4px solid #f4a33a;
+  background: var(--code-bg);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+}
+.post-content .research-label p { margin: 0.25rem 0; }
+.post-content .research-label .research-label-more { font-size: 0.85rem; opacity: 0.85; }
+
 /* ---- Collapsed comic transcript ---- */
 .post-content .transcript {
     margin: 0 0 2rem;

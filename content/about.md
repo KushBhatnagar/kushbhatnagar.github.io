@@ -37,7 +37,8 @@ Everything here starts with learning. To truly learn something, you have to make
 in two ways: I **build** with it, or I **explain** it in plain words. Some topics I do both, many only one.
 It all rests on three things I value: **learning, writing and simplicity**.
 
-- **Learn:** [Tech Digest](/tech-digest/), Digital Dhaba, my weekly AI digest every Thursday.
+- **Learn:** [Tech Digest](/tech-digest/), Digital Dhaba, my weekly AI digest every Thursday, plus
+  [Research notes](/research-notes/): deeper dives into one story, researched with Claude.
 - **Learn + Build:** [Build Log](/build-log/), products I'm building in public.
 - **Learn + Explain:** [Concept Breakdown](/concept-breakdown/), comic-style breakdowns of AI and product
   concepts, no jargon, and [Learning Notes](/learning-notes/), my own notes on what I read.
@@ -46,7 +47,7 @@ It all rests on three things I value: **learning, writing and simplicity**.
     <div class="model-box"><strong>Build</strong><span>Build Log</span></div>
     <div class="model-box"><strong>Explain</strong><span>Concept Breakdown · Learning Notes</span></div>
     <div class="model-arrows"><span>↑</span><span>↑</span></div>
-    <div class="model-box model-base"><strong>Learn</strong><span>Tech Digest, and under everything else</span></div>
+    <div class="model-box model-base"><strong>Learn</strong><span>Tech Digest · Research notes, and under everything else</span></div>
 </div>
 
 ## Get in touch

@@ -1,9 +1,9 @@
-# Research notes — plan (decided 2026-10-23, not built yet)
+# Research notes — plan (decided 2026-10-23, built 2026-12-05)
 
 A fifth kind of page on the blog: selected research explainers from the Digital-Dhaba repo
 (`research/YYYY-MM-DD/<slug>.md`, written by Claude with the `/explain-story` skill after Kush's discussion and
-refinement), turned into blog pages. **Nothing is built yet.** This file records what was decided and what's still open,
-so a later session can build it.
+refinement), turned into blog pages. **Built 2026-12-05** (first note: data centres in space). Skill:
+`.claude/skills/research-note/SKILL.md`. This file records what was decided and how the open questions were settled.
 
 ## Decided (Kush, 2026-10-23)
 
@@ -70,3 +70,18 @@ skill is built.
 
 The 18 notes in Digital-Dhaba `research/` (2026-09-27 → 2026-10-22). Kush picks. Notes whose sources were partly
 "seen only through summaries" (most 2026-10-08 and 2026-10-17 ones) need a closer check before publishing.
+
+## Built 2026-12-05: how the open questions were settled (Claude's defaults, shown to Kush before merge)
+
+- **URL and category:** `/research-notes/<slug>/`, `categories: ["research-notes"]`, posts in `content/posts/`
+  (so `/posts.json` and the Sunday letter pick them up). Landing page `content/research-notes.md`.
+- **Indexed:** yes (search-traffic goal). No ads (AdSense removed 2026-11-19).
+- **Emails:** Sunday letter only (label "Research Note" in `scripts/kit_weekly_roundup.py`). No Thursday-email link yet.
+- **How Kush picks:** he names the file; the skill converts that one file. No `publish:` flag.
+- **Kept:** sources list, "Key terms", ✅/⚠️ marks and citations. **Removed:** "For a <framework> post", "Good angles",
+  "Don't claim", the "How I checked" line. Claude's first person rewritten (see the skill).
+- **Front matter:** `source`, `source_url`, `researched`, `digest`, `anthropic_disclosure`; label via the
+  `research-label` shortcode. `ShowToc: true` (long pages; Concept Breakdown's "lean" rule doesn't apply).
+- **Pages updated:** homepage Tech Digest card text, About (Learn bullet + diagram), Subscribe, Tech Digest intro,
+  site description, `/terms/` ("How I use AI"), `BLOG_WRITING_RULES.md` section 5, `CLAUDE.md`, `docs/NEWSLETTER.md`.
+  Menu: unchanged (no item, as decided).

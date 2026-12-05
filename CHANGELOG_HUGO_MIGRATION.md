@@ -473,6 +473,17 @@ Format: `HH:MM [Phase N] change — detail`
 - Removed `content/tech-digest/2026-12-04/`. Root cause fixed in Digital-Dhaba PR #8: scheduled runs build only on
   Thursday (IST) and only if no issue from the last 5 days exists; a push that only deletes an issue publishes nothing.
 
+## 2026-12-05 — Research notes section built; first note (data centres in space)
+- New `/research-note` skill (`.claude/skills/research-note/SKILL.md`) + `archetypes/research-note.md`: converts one
+  Kush-picked Digital-Dhaba research file into a labelled Research note (removes private prompt sections, rewrites
+  Claude's "I", keeps facts/numbers/✅⚠️ marks/sources).
+- New `layouts/_shortcodes/research-label.html` (+ CSS): "Researched and written with Claude, read and checked by Kush",
+  research date, Digital Dhaba link, optional Anthropic disclosure.
+- New landing `content/research-notes.md` (`/research-notes/`); Sunday letter label "Research Note".
+- First note `content/posts/data-centres-in-space-nvidia-spacex.md` from `research/2026-12-05/…` (draft).
+- Pages updated per the plan: homepage Tech Digest card, About, Subscribe, Tech Digest intro, site description,
+  `/terms/` (How I use AI), `BLOG_WRITING_RULES.md` §5, `CLAUDE.md`, `docs/NEWSLETTER.md`, `docs/RESEARCH_NOTES.md`.
+
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
 - **Assets kept under `/assets/...`** (plan proposed `/images/...`) — avoids breaking indexed image/CV URLs.
