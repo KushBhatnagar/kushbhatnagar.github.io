@@ -11,7 +11,7 @@ description: "Are the big cloud outages connected? Two years of failures, the Fi
 source: "Microsoft races to address outage affecting users around the world"
 source_url: https://www.washingtonpost.com/technology/2026/11/13/microsoft-races-address-outage-affecting-users-around-world/
 researched: 2026-11-13
-digest: ""
+digest: "/tech-digest/2026-11-12/"
 anthropic_disclosure: false
 ---
 

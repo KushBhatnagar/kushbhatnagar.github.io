@@ -99,7 +99,7 @@ Generated in the private repo `KushBhatnagar/Digital-Dhaba`; a GitHub Action the
 `scripts/add_digest.py issues/<date>` and pushes to this repo (auto-publish). Each issue is a bundle in
 `content/tech-digest/<date>/` (`newsletter.txt` = issue HTML byte-for-byte, `digest.json`, `hero.*`,
 generated `index.md` with `build.publishResources: false`). `layouts/tech-digest/single.html` serves
-the HTML standalone with site bar / SEO / GA / fixed placeholders; `list.html` is the archive.
+the HTML standalone with site bar / SEO / GA / fixed placeholders / a "Research notes from this issue" strip; `list.html` is the archive.
 Never edit `newsletter.txt` by hand; re-import instead. Setup and flow: `docs/TECH_DIGEST.md`.
 
 ## Newsletter (Kit) — Phase 4

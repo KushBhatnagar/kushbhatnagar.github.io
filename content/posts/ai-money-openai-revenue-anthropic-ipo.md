@@ -11,7 +11,7 @@ description: "Does the AI money add up? OpenAI's revenue gap, Anthropic's IPO an
 source: "OpenAI annualised revenues $20B less than previously signalled"
 source_url: https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html
 researched: 2026-10-17
-digest: ""
+digest: "/tech-digest/2026-10-15/"
 anthropic_disclosure: true
 ---
 
