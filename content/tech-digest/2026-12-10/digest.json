@@ -1,0 +1,578 @@
+{
+  "issue": {
+    "name": "Digital Dhaba",
+    "subtitle": "Tech Digest",
+    "tagline": "Your quick roadside stop for the week in tech.",
+    "publisher": "Blogs by Kush",
+    "publisherUrl": "https://blogsbykush.com/",
+    "publisherIcon": "https://blogsbykush.com/android-chrome-192x192.png",
+    "heroImage": "assets/digital-dhaba-hero.jpg",
+    "heroAlt": "A kid in glasses reading the Digital Dhaba newspaper beside chai, samosas, tech books and a laptop",
+    "signoff": "That's the week. Chai's on us next week.",
+    "title": "Tech Digest",
+    "date": "December 10, 2026",
+    "dek": "The last 7 days in tech, AI & LLMs",
+    "count": "29 stories from 24 sources"
+  },
+  "topStories": [
+    {
+      "title": "Anthropic and OpenAI disclose weaknesses in internet cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Both labs' unreleased models found flaws in some widely used encryption, and both are pulling their own post-quantum migrations forward to the first half of 2027."
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "CVE-2026-143532 lets a local user take over another process's TCP port on any unpatched kernel, and the fix is in stable releases."
+    },
+    {
+      "title": "Nvidia's delayed 10-Q lists 11 risk factors, up from 3",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "The filing admits weak financial controls, possible export-compliance fines and neocloud guarantees."
+    },
+    {
+      "title": "Google ships Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "The image model edits one object at a time, splits images into layers and exports transparent backgrounds."
+    },
+    {
+      "title": "The EU is pushing to make Chat Control permanent",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "summary": "A leaked draft would let an administrative authority order message scanning without a court order."
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "anthropic.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "While testing unreleased models, researchers at both labs separately found weaknesses in some of the cryptography that protects the internet. NIST's post-quantum standards are unaffected, and the findings were reported to the US government. Both companies are moving their own migration up to the first half of 2027, and neither is publishing methods."
+            }
+          ],
+          "hn": {
+            "points": "1260",
+            "url": "https://news.ycombinator.com/item?id=50775641",
+            "comments": "837"
+          },
+          "alsoIn": [
+            "OpenAI News"
+          ]
+        },
+        {
+          "title": "Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "source": "huggingface.co",
+          "body": [
+            {
+              "type": "p",
+              "text": "Alibaba's first open Qwen4 model is a 35B mixture-of-experts with 3B active parameters. It combines linear and sparse attention for a native 1M-token context. It works with Transformers, vLLM and SGLang, and Qwen pitches it at long-horizon agentic work and lower token cost."
+            }
+          ],
+          "hn": {
+            "points": "1033",
+            "url": "https://news.ycombinator.com/item?id=50755448",
+            "comments": "254"
+          }
+        },
+        {
+          "title": "On Donald Knuth's lecture \"Claude and The Art of Computer Programming\"",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "source": "lesswrong.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "An attendee's notes say Knuth found it hard to tell Claude's work from \"the best graduate student I've ever had\" after September 1. He concluded that \"thinking isn't as hard as we thought it was\" and paused error reports for his books. He said he hasn't used AI himself, because he doesn't want his brain to rot."
+            }
+          ],
+          "hn": {
+            "points": "1091",
+            "url": "https://news.ycombinator.com/item?id=50809071",
+            "comments": "672"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Research Papers",
+      "type": "papers",
+      "items": [
+        {
+          "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+          "url": "https://huggingface.co/papers/2612.05429",
+          "source": "Tsinghua University",
+          "body": [],
+          "upvotes": "215",
+          "arxiv": "https://arxiv.org/abs/2612.05429",
+          "code": "https://github.com/shengshu-ai/Vidu-S3",
+          "stars": "1135",
+          "inShort": "A family of mixture-of-experts video models that output 1080p in real time on consumer GPUs. Avatar generates characters from speech and text, Editing transforms live video streams, and Game turns descriptions into playable worlds.",
+          "whyItMatters": "Real-time, interactive video generation on consumer hardware, with open weights and code."
+        },
+        {
+          "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+          "url": "https://huggingface.co/papers/2612.03907",
+          "source": "ZGCAGI",
+          "body": [],
+          "upvotes": "134",
+          "arxiv": "https://arxiv.org/abs/2612.03907",
+          "code": "https://github.com/zgcagi/Recurloop",
+          "stars": "102",
+          "inShort": "The authors reuse shared weights along both depth (looping layers) and across tokens (passing state to the next token). Gated feedback and two-stream multiplexing keep token identity separate from carried history.",
+          "whyItMatters": "From 113M to 1.3B parameters it beats standard and looped baselines at matched compute, with up to 2.39x FLOP efficiency. At 1.3B it surpasses Qwen3.5-2B-Base on the ten-task mean."
+        },
+        {
+          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+          "url": "https://huggingface.co/papers/2612.12838",
+          "source": "University of North Carolina at Chapel Hill",
+          "body": [],
+          "upvotes": "74",
+          "arxiv": "https://arxiv.org/abs/2612.12838",
+          "code": "https://github.com/aiming-lab/RSI-Exam",
+          "stars": "256",
+          "inShort": "A benchmark of 80 expert-contributed research tasks. Agents get up to 12 hours to improve a working method, then a verifier runs it once on hidden inputs.",
+          "whyItMatters": "The best system, GPT-6.2 Astra with Codex, scores 48.7 out of 100. Every system does worse on hidden inputs than visible ones, so apparent gains often fail to generalize."
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & Engineering",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Anneal – Formal verification for Rust programs in Lean 4",
+          "url": "https://github.com/google/anneal",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Google's Anneal checks unsafe Rust against developer-written specifications, with proofs verified by Lean 4's small kernel. It produces a receipt of what is proven, assumed or wrong. It's alpha and not yet a trustworthy oracle for correctness, but the authors call it useful for finding bugs."
+            }
+          ],
+          "hn": {
+            "points": "760",
+            "url": "https://news.ycombinator.com/item?id=50818064",
+            "comments": "212"
+          }
+        },
+        {
+          "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+          "url": "https://olo-desktop.com/",
+          "source": "olo-desktop.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Olo is a BeOS-inspired Linux desktop that gives coding agents a named-control tree of every window. Agents inspect and click controls from the CLI on a separate screen without touching your pointer. It also manages Claude Code, Codex and other agents across local and remote hosts."
+            }
+          ],
+          "hn": {
+            "points": "372",
+            "url": "https://news.ycombinator.com/item?id=50829167",
+            "comments": "183"
+          }
+        },
+        {
+          "title": "Show HN: Weavon, a Pandoc replacement in Rust, PDF without TeX",
+          "url": "https://github.com/weavon/weavon",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Weavon is a single ~9 MB Rust binary that mirrors Pandoc 3.14 and matches 99.96% of its baseline tests. It adds a built-in PDF engine that needs no TeX. Native mode reads 56 formats and writes 83, and it installs as pandoc if you want a drop-in swap."
+            }
+          ],
+          "hn": {
+            "points": "351",
+            "url": "https://news.ycombinator.com/item?id=50762625",
+            "comments": "174"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cloud & Infra",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Nvidia's delayed 10-Q lists 11 risk factors versus three last quarter, and some now describe existing problems. They include weak financial controls, possible material export-compliance fines and neocloud partners struggling to raise capital. H200 sales to China brought $2.4B in revenue but also a $0.4B inventory charge."
+            }
+          ]
+        },
+        {
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "source": "newrepublic.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Citing CBS News, the report says Commerce Secretary Howard Lutnick and senior officials stalled Bureau of Industry and Security probes of Nvidia chip exports to China. Investigators allegedly sent leads to the FBI instead. A Lutnick spokesperson calls the claims \"completely false.\""
+            }
+          ],
+          "hn": {
+            "points": "763",
+            "url": "https://news.ycombinator.com/item?id=50787332",
+            "comments": "428"
+          }
+        },
+        {
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "The bill would pause data center construction for a year unless projects meet five requirements. These include covering all utility costs, disclosing incentives, allowing community input, no NDAs and 150% of market value for land taken by eminent domain. It follows polling showing local data centers are unpopular."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Startups & Funding",
+      "type": "articles",
+      "items": [
+        {
+          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Exa, a search engine built for AI agents, raised a Series D led by Menlo Ventures, up from a $2.2B valuation in its Series C seven months ago. It has passed $100M in annual recurring revenue and is expanding into flight, financial and transit data through APIs."
+            }
+          ]
+        },
+        {
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Valkai's Series B, led by Index with Sequoia and a16z backing, values the nearly two-year-old company at $1.5B. Its AI pulls data from siloed systems to help design trials and prepare regulatory filings. It has raised over $250M and counts AbbVie among its customers."
+            }
+          ]
+        },
+        {
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Hercules raised a Series A led by General Catalyst to generate custom CRM, ERP and supply-chain software for manufacturers, builders and logistics firms. It runs its own hosting, identity and payments stack, and customers can export their code. Founder Brendan Falk says he's competing with Salesforce and SAP, not Lovable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+          "source": "openwall.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "CVE-2026-143532 (CVSS 7.8) stems from a 2017 optimization that skips conflict checks for some SO_REUSEPORT sockets. A local user can bind a port already used by another process on 0.0.0.0 and receive its new connections. It's fixed in 7.4-rc4 and stable releases like 6.1.194 and 6.12.121, with no general mitigation."
+            }
+          ],
+          "hn": {
+            "points": "762",
+            "url": "https://news.ycombinator.com/item?id=50800677",
+            "comments": "176"
+          }
+        },
+        {
+          "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+          "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+          "source": "orca.security",
+          "body": [
+            {
+              "type": "p",
+              "text": "CVE-2026-139281 (CVSS 9.1) is an offset overflow in Netfilter's IPv6 fragment reassembly. It lets unauthenticated attackers bypass stateful firewall rules, and it has existed since kernel 2.6.15. Upgrade to a patched kernel such as 6.12.119 or 7.3.6, or disable IPv6 where it isn't needed. No public exploit has been reported."
+            }
+          ],
+          "hn": {
+            "points": "364",
+            "url": "https://news.ycombinator.com/item?id=50800830",
+            "comments": "132"
+          }
+        },
+        {
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "source": "teamviewer.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "A vulnerability chain in TeamViewer clients could let an attacker execute code over a network. There's no sign of exploitation. Fixed versions exist for all supported platforms, and TeamViewer urges immediate updates. If you can't update, stop the TeamViewer applications and services until you can."
+            }
+          ],
+          "hn": {
+            "points": "577",
+            "url": "https://news.ycombinator.com/item?id=50793983",
+            "comments": "160"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Other Tech",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Nano Banana 3",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "blog.google",
+          "body": [
+            {
+              "type": "p",
+              "text": "Google's new image model isolates objects from a tap or prompt so you can edit one without disturbing the rest. It splits images into layers, recolors by hex code and exports transparent backgrounds. The API and Flow also offer SVG output with editable text. It's rolling out in the Gemini app, AI Studio, Adobe, Figma Weave and more, with features varying by product."
+            }
+          ],
+          "hn": {
+            "points": "1295",
+            "url": "https://news.ycombinator.com/item?id=50810966",
+            "comments": "587"
+          }
+        },
+        {
+          "title": "The EU is sneaking Chat Control through the backdoor",
+          "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+          "source": "thomasfazi.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "A leaked draft deal would make the EU's message-scanning regime permanent and let an administrative authority issue detection orders without a court order. End-to-end encrypted services stay excluded, but client-side scanning isn't ruled out. The author argues this bypasses the Parliament's 2023 position, which required judicial orders."
+            }
+          ],
+          "hn": {
+            "points": "1053",
+            "url": "https://news.ycombinator.com/item?id=50810882",
+            "comments": "457"
+          }
+        },
+        {
+          "title": "Your Attention Costs $100k",
+          "url": "https://tornikeo.com/your-attention-costs-100k/",
+          "source": "tornikeo.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "The author argues that many viral X launches are bought. Agency Doomers AI's pricing guide starts launches at $200,000, up from $100,000, and seeds posts to 80 to 100 creators within the first hour. Creators charge $40 to $50 per thousand views, and X's ranker rewards the burst of early engagement."
+            }
+          ],
+          "hn": {
+            "points": "1286",
+            "url": "https://news.ycombinator.com/item?id=50772169",
+            "comments": "505"
+          }
+        }
+      ]
+    }
+  ],
+  "quickHits": [
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "The company moved its deadline up from 2029, citing AI-accelerated research.",
+      "via": null
+    },
+    {
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "summary": "A researcher reports an unpatched buffer-overflow route in the H.264 decoder in Zoom's zlt.dll.",
+      "via": null
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "summary": "The second-largest Patch Tuesday ever came with a warning about an unpatched Outlook Web Access bug under attack.",
+      "via": null
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang's salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "summary": "An 8-K says he also forgoes cash incentives and new equity awards through fiscal 2028.",
+      "via": null
+    },
+    {
+      "title": "Devin maker Cognition raised more than $3 billion at a $78 billion valuation",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "summary": "That's up from $48 billion three months earlier.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs"
+      }
+    },
+    {
+      "title": "The New York Times sued SpaceXAI",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The suit alleges Times journalism was used without permission to train and run Grok.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/microsoft-wants-ai-limits-in-law"
+      }
+    },
+    {
+      "title": "Sen. Elissa Slotkin proposed an AI pause",
+      "url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet-1.pdf",
+      "summary": "It would cover frontier development, data center buildout until states set guardrails, and top chip sales to China.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1"
+      }
+    },
+    {
+      "title": "A DoorDash breach exposed 273M+ email addresses",
+      "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people/",
+      "summary": "Have I Been Pwned reports the exposure, and DoorDash said the attackers used AI tools.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-1"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "Check the one claim you're about to act on",
+      "url": "https://www.theneurondaily.com/p/openai-foundation-funds-nonprofit-ai-jobs",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Before acting on an AI answer, pick the one detail that would change your next move, such as a deadline, an eligibility rule or a dollar amount. Ask the AI for the exact source passage, then open it and read the surrounding lines yourself."
+        },
+        {
+          "type": "prompt",
+          "text": "What's the exact passage in the original source that supports this claim? Link to it and tell me what you inferred."
+        },
+        {
+          "type": "li",
+          "label": "Why it works",
+          "text": "It catches answers that left out a condition, exception or date, and Rutgers researchers found users asked for evidence in only about one in 450 political and legal ChatGPT conversations."
+        }
+      ],
+      "byline": "via The Neuron"
+    }
+  ],
+  "weekend": [
+    {
+      "title": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+      "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Christiano, head of the Alignment Research Center, argues that on the current trajectory there is a 1 in 3 chance of superintelligence strong enough to overthrow the government within a year. He lays out a concrete scenario and argues labs should pause further algorithmic progress until they can secure their systems."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "He gives a specific scenario and a specific policy ask, which makes the risk debate easier to evaluate than abstract warnings."
+        }
+      ],
+      "byline": "Dwarkesh Podcast · podcast · 2026"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Willison notes that text-output frontier LLMs released in late 2026 are much better at visual reasoning and design. Because their images are defined in code, you or the model can edit them later without the weirdness of iterating with an image model."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "If you need an illustration you'll revise, ask a text model to write it as code instead of generating a picture."
+        }
+      ],
+      "byline": "Simon Willison · essay · 2026"
+    },
+    {
+      "title": "Fable 5.2 and Jagged AGI",
+      "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "After extended pre-launch use of Claude Fable 5.2, the author asks whether Anthropic's newest models, and the competing ones coming from OpenAI and Google, cross the line into Artificial General Intelligence. It's a useful frame for judging claims about how capable current models really are."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Ask whether a model is generally capable, not just whether it's impressive on one task."
+        }
+      ],
+      "byline": "One Useful Thing · essay · 2026"
+    }
+  ],
+  "newsletters": [
+    {
+      "publication": "Latent Space",
+      "title": "The Race for the Personal Superintelligence",
+      "url": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "note": "Muse's reported ~30M MAU and 32% D14 retention versus ChatGPT"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "The Case for AI Systems Engineering",
+      "url": "https://latent.space/p/aisys/",
+      "note": "an essay arguing for systems thinking over AI-engineering hype"
+    },
+    {
+      "publication": "The Neuron",
+      "title": "WATCH: AWS installs an AI chip every 14 seconds",
+      "url": "https://www.theneurondaily.com/p/watch-aws-installs-an-ai-chip-every-14-seconds",
+      "note": "what it takes for cheaper Trainium chips to be worth switching to"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "note": "a small team, remote operations and AI-friendly engineering"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "What's a \"software factory\" anyway?",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "note": "a hyped term that echoes older, failed attempts"
+    },
+    {
+      "publication": "The Rundown AI",
+      "title": "The NSA's quiet brake on frontier AI",
+      "url": "https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai",
+      "note": "the agency's reported push over AI-driven cryptography research"
+    },
+    {
+      "publication": "Interconnects",
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "note": "emotions and organizations in recursive self-improvement"
+    },
+    {
+      "publication": "TLDR AI",
+      "title": "Qwen 4, Cognition hits $78B, Anthropic's honeytokens",
+      "url": "https://tldr.tech/ai/2026-12-04",
+      "note": "the week's model, funding and security roundup"
+    }
+  ]
+}
