@@ -48,6 +48,8 @@ copy, `draft: true` until Kush approves, links + build check) still applies.
 5. **Rewrite Claude's first person**, because on Kush's site "I" reads as Kush:
    - "I couldn't confirm…", "I read…" → passive or neutral ("couldn't be confirmed", "read in full");
    - "*My reading:* …" / "*My own knowledge:* …" → "*Writer's note (not from a source):* …";
+   - **Opinion sections** ("My view" lines, "My point of view", "Where I land", "my inference"): remove them, research
+     only (Kush, 2026-12-16). Kush's own take goes in a Learning Note. Ask him if a note is mostly opinion.
    - "I'm made by Anthropic…" → remove from the body; when a note involves Anthropic or Claude, set
      `anthropic_disclosure: true` (the label adds "Claude is made by Anthropic, which appears in this story").
    - Keep everything else word for word: facts, numbers, hedges, ✅/⚠️ marks, citations `[n]`.

@@ -508,6 +508,14 @@ Format: `HH:MM [Phase N] change — detail`
   (11-12), Google AI answers (11-19); `layouts/home.html` keeps Research notes out of "Recent posts". Skill, CLAUDE.md,
   docs/RESEARCH_NOTES.md updated.
 
+## 2026-12-16 — Research note: why some tech products dominate (research only)
+- `content/posts/why-some-tech-products-dominate.md` (`/research-notes/why-some-tech-products-dominate/`, date 2026-12-15 =
+  research date) from Digital-Dhaba `research/2026-12-15/why-some-tech-products-dominate.md` (124 sources).
+- Kush chose **research only**: removed Claude's "My point of view" section, 7 "My view" lines, "Where I land", one
+  unsourced "my reading" bullet (Apple), the Skype "(my reading)" cell and one "my inference"; kept "Lessons for product
+  managers" (sourced). Two "I saw / I couldn't verify" lines made neutral. `notes/` working files not published.
+  Anthropic disclosure (Claude in Excel). Added to PR #51. Skill + docs: new opinion-removal rule.
+
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
 - **Assets kept under `/assets/...`** (plan proposed `/images/...`) — avoids breaking indexed image/CV URLs.

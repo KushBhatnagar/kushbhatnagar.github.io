@@ -4,7 +4,7 @@ Follow-on to the Jekyll → Hugo migration (see `CHANGELOG_HUGO_MIGRATION.md`).
 Work happens on a feature branch → PR into `main` → merge = deploy. (Before go-live on 2026-10-04 PRs went into
 `hugo-migration`; that branch was retired on 2026-10-05.)
 
-## ▶ STATUS — where we left off (updated 2026-12-05, 9 older Research notes backfilled)
+## ▶ STATUS — where we left off (updated 2026-12-16, Research note: why some tech products dominate)
 
 **🚀 LIVE on Hugo since 2026-10-04** (PR #2). Phases 0–4, Learning Notes and the three writing skills are all done.
 Work flow now: feature branch → PR into `main` → merge = deploy (~2 min). PRs #1–#42 hold the history. Only branch: `main` (+ standing temp branch `claude/adoring-thompson-o24o0b` for small changes: never delete, restart from `main` after each merge (Kush, 2026-10-17)).
@@ -44,6 +44,7 @@ Work flow now: feature branch → PR into `main` → merge = deploy (~2 min). PR
    (2026-09-27 → 2026-11-30); 23 Oct and 13 Nov notes merged. Letter 2026-12-06 = data centres + decide-first (30 Nov) only.
    PR #49/#50 merged. Gap fixes (issue pages link to their notes, `digest` on 3 older notes, homepage Recent posts
    excludes Research notes) in the next PR. Details: `docs/RESEARCH_NOTES.md`.
+   2026-12-16: `why-some-tech-products-dominate` (research date 15 Dec, research only) added to PR #51 → Sunday letter 20 Dec.
 1. Blog PR #28 and Digital-Dhaba PR #2 merged 2026-10-13 (new times on main in both repos). Watch: Digital Dhaba
    Thu 2026-10-15 arrives 07:00 IST (Actions: build run around 00:30 IST, log "Scheduling for Thu … 07:00 IST"); Sunday letter
    2026-10-18 arrives 09:00 IST (posts dated 11–17 Oct).

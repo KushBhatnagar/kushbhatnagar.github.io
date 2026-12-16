@@ -83,7 +83,7 @@ skill is built.
 
 ## Status (2026-12-05)
 
-**Published: 10 Research notes** (all `/research-notes/<slug>/`, dated with their research date):
+**Published: 11 Research notes** (all `/research-notes/<slug>/`, dated with their research date):
 
 | Date | Post | From Digital-Dhaba `research/` |
 |---|---|---|
@@ -97,6 +97,7 @@ skill is built.
 | 2026-11-19 | google-ai-answers-cut-clicks-all-about-berlin | same |
 | 2026-11-30 | decide-first-then-ask-ai | same |
 | 2026-12-05 | data-centres-in-space-nvidia-spacex (Anthropic disclosure) | same |
+| 2026-12-15 | why-some-tech-products-dominate (Anthropic disclosure; **research only**: Claude's "My point of view", "My view" lines and "Where I land" removed, Kush) | same (its `notes/` working files not published) |
 
 Not published (Kush didn't pick them): 2026-10-08 anthropic-reported-claude-diary-to-police, meta-microsoft-cut-back-claude,
 openai-agents-loose-on-the-web; 2026-10-17 anthropic-replaces-git-scion, passkeys-are-a-trap-debate; 2026-10-22
@@ -123,3 +124,7 @@ and the 2026-10-01 / 2026-10-07 notes.
    notes are reached from the Tech Digest card, `/research-notes/` and the issue pages.
 
 **Rule for future notes:** set `digest` only to an issue that carried the story on or before the research date.
+
+**Rule added 2026-12-16 (Kush):** when a research file mixes research with Claude's own opinions ("My view", "My point of
+view", "Where I land"), publish **research only**: remove the opinion parts, keep everything sourced (including PM
+lessons backed by sources). Kush's own take belongs in a Learning Note.
