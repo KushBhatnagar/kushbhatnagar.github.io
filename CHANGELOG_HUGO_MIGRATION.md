@@ -516,6 +516,12 @@ Format: `HH:MM [Phase N] change — detail`
   managers" (sourced). Two "I saw / I couldn't verify" lines made neutral. `notes/` working files not published.
   Anthropic disclosure (Claude in Excel). Added to PR #51. Skill + docs: new opinion-removal rule.
 
+## 2026-12-16 — Research notes: ⚠️ and ✅ mean the same thing everywhere
+- Kush spotted that `/research-notes/` says "Sources marked ⚠️ were seen only through search summaries", which held for
+  only 3 of 11 notes. Fixed: landing text reworded to match all formats; ⚠️ removed where it meant a caution (Attention
+  "Aged" ×2, Google AI answers "Narrower than it sounds" ×2, labels now bold); data-centres key ✅ = confirmed (was "read
+  in full"); archetype + skill rule: ⚠️ only = summary only, ✅ = confirmed, same key line on every note with marks.
+
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.
 - **Assets kept under `/assets/...`** (plan proposed `/images/...`) — avoids breaking indexed image/CV URLs.

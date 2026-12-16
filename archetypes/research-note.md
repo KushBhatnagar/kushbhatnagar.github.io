@@ -20,8 +20,8 @@ anthropic_disclosure: false   # true when the story involves Anthropic or Claude
 
 **Original story:** [<title>](<url>) · <outlet> · <date>
 
-**How to read the marks:** ✅ the source was read in full · ⚠️ seen only through search summaries, so check
-before quoting · 🗣️ claimed · ❓ unclear.
+**How to read the marks:** ⚠️ seen only through search summaries, so check before quoting · ✅ confirmed ·
+🗣️ claimed · ❓ unclear.
 
 ## In one line
 

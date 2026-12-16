@@ -128,3 +128,10 @@ and the 2026-10-01 / 2026-10-07 notes.
 **Rule added 2026-12-16 (Kush):** when a research file mixes research with Claude's own opinions ("My view", "My point of
 view", "Where I land"), publish **research only**: remove the opinion parts, keep everything sourced (including PM
 lessons backed by sources). Kush's own take belongs in a Learning Note.
+
+**Marks made consistent 2026-12-16 (Kush):** ⚠️ = seen only through search summaries, everywhere. Removed ⚠️ used as a
+caution in Attention ("Aged") and Google AI answers ("Narrower than it sounds"); data-centres key now says ✅ = confirmed
+(it said "read in full"). Landing page reworded: news notes give confirmed vs claimed, paper/essay notes give what held up;
+⚠️ or a "seen only through search summaries" list means not read in full; each note explains its marks. Older notes
+(Stripe, Dark.ai, personal agents) don't record which sources were read: left as written.
+
