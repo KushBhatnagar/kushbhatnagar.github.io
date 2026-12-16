@@ -19,8 +19,8 @@ anthropic_disclosure: true
 
 **Original story:** [Nvidia partners with SpaceX to launch datacenters into space](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880) · The Next Platform (Jeff Burt) · 2 Dec 2026 · ▲ 545 on [Hacker News](https://news.ycombinator.com/item?id=50730556) (1,564 comments) · 20 sources
 
-**How to read the marks:** ✅ the source was read in full · ⚠️ seen only through search summaries, so check
-before quoting · 🗣️ claimed · ❓ unclear.
+**How to read the marks:** ⚠️ seen only through search summaries, so check before quoting · ✅ confirmed ·
+🗣️ claimed · ❓ unclear.
 
 ## In one line
 Nvidia and SpaceX plan to put AI computers on satellites, where sunlight is plentiful and no neighbours can object, but nobody has shown it can work cheaply or at a large scale.

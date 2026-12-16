@@ -35,8 +35,11 @@ copy, `draft: true` until Kush approves, links + build check) still applies.
    1. The label shortcode: `{{</* research-label */>}}` (renders "Researched and written with Claude, read and
       checked by Kush", the research date, the stale-details warning and the Digital Dhaba link from front matter).
    2. The source line: **Original story:** link · outlet · date (keep the HN line if present).
-   3. **How to read the marks:** one short line: ✅ the source was read in full; ⚠️ seen only through search
-      summaries, so check before quoting; 🗣️ claimed; ❓ unclear.
+   3. **How to read the marks:** one short line, the same on every note that uses marks: ⚠️ seen only through
+      search summaries, so check before quoting · ✅ confirmed · 🗣️ claimed · ❓ unclear (add 🟡 read in part, if the
+      note uses it). **⚠️ means only "summary only"** across the site (Kush, 2026-12-16): if the research uses ⚠️ for
+      anything else ("Aged", "Narrower than it sounds"), remove the emoji and keep the bold label. ✅ means "confirmed",
+      never "read in full".
    4. The research sections, kept: In one line · What happened · Why it matters · The background you need ·
       Key terms · Confirmed vs. claimed · Different views · any extra explainer section (e.g. "How the attack
       worked", "What you can do") · What to watch next · Sources.

@@ -59,8 +59,8 @@ An analogy: it is like a library where the librarian reads you a summary of a bo
 ## What has held up, and what hasn't
 - ✅ Held up: a second experiment points the same way. Wang and colleagues ran a registered test with 1,100 people (arXiv, August 2026). They found that removing Google's AI features raised clicks to publishers, and that an AI-only search experience lowered both clicks and trust.
 - ✅ Held up: Pew's 2025 study of 900 adults also found fewer clicks when AI summaries appeared, 8% against 15%. That was not a controlled experiment.
-- ⚠️ Narrower than it sounds: the main study covered only US desktop Chrome users over two weeks in early 2026, about 770 people in the compared groups. It does not cover mobile phones, where most searching happens.
-- ⚠️ Narrower than it sounds: the 40% applies to searches that show an AI answer. Across all searches the estimated loss is about 18.5%.
+- **Narrower than it sounds:** the main study covered only US desktop Chrome users over two weeks in early 2026, about 770 people in the compared groups. It does not cover mobile phones, where most searching happens.
+- **Narrower than it sounds:** the 40% applies to searches that show an AI answer. Across all searches the estimated loss is about 18.5%.
 - ❓ Still debated: whether AI answers hurt revenue as much as clicks. RevScope says AI visitors may buy more often, but the evidence is thin.
 - ❓ Still debated: how much of All About Berlin's loss is AI answers alone. Bouliane's figures are his own, and he doesn't give his measurement method.
 
