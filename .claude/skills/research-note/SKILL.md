@@ -28,7 +28,8 @@ copy, `draft: true` until Kush approves, links + build check) still applies.
    - `title`: the research file's `#` headline (already plain language). Keep it unless Kush asks.
    - `date`: today (publishing day; the Sunday letter picks posts by date). `researched`: the folder date.
    - `source` / `source_url`: the original story. `digest`: `/tech-digest/<issue date>/` if it came from an issue
-     that exists in `content/tech-digest/`.
+     that exists in `content/tech-digest/` and carried the story on or before the research date (search the issues'
+     `digest.json`). That issue page then links back to the note automatically. Leave it empty if unsure.
    - `summary` (≤140 chars), `description` (140–160, main keyword), `tags` (2–4, reuse existing first).
 3. **Body, in this order:**
    1. The label shortcode: `{{</* research-label */>}}` (renders "Researched and written with Claude, read and
@@ -47,6 +48,8 @@ copy, `draft: true` until Kush approves, links + build check) still applies.
 5. **Rewrite Claude's first person**, because on Kush's site "I" reads as Kush:
    - "I couldn't confirm…", "I read…" → passive or neutral ("couldn't be confirmed", "read in full");
    - "*My reading:* …" / "*My own knowledge:* …" → "*Writer's note (not from a source):* …";
+   - **Opinion sections** ("My view" lines, "My point of view", "Where I land", "my inference"): remove them, research
+     only (Kush, 2026-12-16). Kush's own take goes in a Learning Note. Ask him if a note is mostly opinion.
    - "I'm made by Anthropic…" → remove from the body; when a note involves Anthropic or Claude, set
      `anthropic_disclosure: true` (the label adds "Claude is made by Anthropic, which appears in this story").
    - Keep everything else word for word: facts, numbers, hedges, ✅/⚠️ marks, citations `[n]`.

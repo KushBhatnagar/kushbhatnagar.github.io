@@ -503,6 +503,18 @@ Format: `HH:MM [Phase N] change — detail`
   the other 8 are dated before that week, so they're never emailed.
 - PR #49 merged (Kush). Follow-up: decide-first's Nadella line now links to the Pragmatic Engineer piece (Kush's link);
   `docs/RESEARCH_NOTES.md` status table, new decisions and 3 open gaps; `CLAUDE.md` "Four skills".
+- PR #50 merged. Then (Kush: "go with your suggestions"): `layouts/tech-digest/single.html` "Research notes from this issue"
+  strip (notes whose `digest` = the issue; `$` escaped for replaceRE); `digest` on ai-money (10-15), outages/Fireworks
+  (11-12), Google AI answers (11-19); `layouts/home.html` keeps Research notes out of "Recent posts". Skill, CLAUDE.md,
+  docs/RESEARCH_NOTES.md updated.
+
+## 2026-12-16 — Research note: why some tech products dominate (research only)
+- `content/posts/why-some-tech-products-dominate.md` (`/research-notes/why-some-tech-products-dominate/`, date 2026-12-15 =
+  research date) from Digital-Dhaba `research/2026-12-15/why-some-tech-products-dominate.md` (124 sources).
+- Kush chose **research only**: removed Claude's "My point of view" section, 7 "My view" lines, "Where I land", one
+  unsourced "my reading" bullet (Apple), the Skype "(my reading)" cell and one "my inference"; kept "Lessons for product
+  managers" (sourced). Two "I saw / I couldn't verify" lines made neutral. `notes/` working files not published.
+  Anthropic disclosure (Claude in Excel). Added to PR #51. Skill + docs: new opinion-removal rule.
 
 ## Known deviations from the original MIGRATION_PLAN.md
 - **URLs preserved** as `/:categories/:title/` (plan proposed `/posts/:slug/`) — frozen to the live sitemap for zero SEO loss.

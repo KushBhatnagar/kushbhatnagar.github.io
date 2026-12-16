@@ -48,6 +48,10 @@
        leave them out of "Recent posts" so the homepage doesn't list them twice. */}}
 {{- $breakdowns := where (where site.RegularPages "Section" "posts") "Params.categories" "intersect" (slice "concept-breakdown") }}
 {{- $pages = $pages | complement (first (site.Params.homeInfoParams.breakdownCards | default 2) $breakdowns.ByDate.Reverse) }}
+{{- /* Research notes (Claude-written) stay out of "Recent posts" so it shows Kush's own posts (Kush, 2026-12-05).
+       They're reached from the Tech Digest card, /research-notes/ and each Digital Dhaba issue page. */}}
+{{- $research := where (where site.RegularPages "Section" "posts") "Params.categories" "intersect" (slice "research-notes") }}
+{{- $pages = $pages | complement $research }}
 {{- end }}
 
 {{- /* blogsbykush: the homepage shows only the latest homeInfoParams.recentPosts posts, no pagination

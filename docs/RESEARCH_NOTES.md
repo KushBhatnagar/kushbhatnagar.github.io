@@ -83,7 +83,7 @@ skill is built.
 
 ## Status (2026-12-05)
 
-**Published: 10 Research notes** (all `/research-notes/<slug>/`, dated with their research date):
+**Published: 11 Research notes** (all `/research-notes/<slug>/`, dated with their research date):
 
 | Date | Post | From Digital-Dhaba `research/` |
 |---|---|---|
@@ -97,6 +97,7 @@ skill is built.
 | 2026-11-19 | google-ai-answers-cut-clicks-all-about-berlin | same |
 | 2026-11-30 | decide-first-then-ask-ai | same |
 | 2026-12-05 | data-centres-in-space-nvidia-spacex (Anthropic disclosure) | same |
+| 2026-12-15 | why-some-tech-products-dominate (Anthropic disclosure; **research only**: Claude's "My point of view", "My view" lines and "Where I land" removed, Kush) | same (its `notes/` working files not published) |
 
 Not published (Kush didn't pick them): 2026-10-08 anthropic-reported-claude-diary-to-police, meta-microsoft-cut-back-claude,
 openai-agents-loose-on-the-web; 2026-10-17 anthropic-replaces-git-scion, passkeys-are-a-trap-debate; 2026-10-22
@@ -113,13 +114,17 @@ and the 2026-10-01 / 2026-10-07 notes.
 - Proposals 1–8 above: all applied (label, private sections removed, visible date, Kush reviews, Anthropic disclosure,
   research-note → issue link where known, writing rules §5) except as noted under "Gaps".
 
-**Gaps found 2026-12-05 (not done, Kush to decide):**
-1. **Digital Dhaba issue → Research note link** (proposal 7, "link both ways"): issue pages don't link to their research
-   note. Idea: `layouts/tech-digest/single.html` lists Research notes whose `digest` matches the issue (no edits to
-   `newsletter.txt`). Today only 3 notes have `digest` set.
-2. **`digest` on the older notes:** the stories appear in these issues (search of `digest.json`): ai-money → 2026-10-15,
-   outages/Fireworks → 2026-11-12, Google AI answers → 2026-11-19 (on or before the research date, so likely "found via").
-   Attention (2026-10-15) and personal agents (2026-10-29) appear only *after* their research date; Stripe/OpenRouter and
-   Dark.ai in no issue. Not set yet.
-3. **Homepage "Recent posts"** shows the latest 2 posts of any kind, so today it's two Research notes and none of Kush's
-   own posts. Options: leave it; exclude `research-notes` from Recent posts; or show Research notes elsewhere.
+**Gaps found 2026-12-05, fixed the same day (Kush: "go with your suggestions"):**
+1. **Digital Dhaba issue → Research note link:** `layouts/tech-digest/single.html` adds a "Research notes from this issue"
+   strip under the site bar for every Research note whose `digest` is that issue (`newsletter.txt` untouched).
+2. **`digest` set on three older notes** whose story appeared in an issue on or before the research date: ai-money →
+   2026-10-15, outages/Fireworks → 2026-11-12, Google AI answers → 2026-11-19. Not set (by design): Attention and personal
+   agents (their issues came after the research), Stripe/OpenRouter and Dark.ai (in no issue).
+3. **Homepage "Recent posts" excludes Research notes** (`layouts/home.html`), so it shows Kush's own posts. Research
+   notes are reached from the Tech Digest card, `/research-notes/` and the issue pages.
+
+**Rule for future notes:** set `digest` only to an issue that carried the story on or before the research date.
+
+**Rule added 2026-12-16 (Kush):** when a research file mixes research with Claude's own opinions ("My view", "My point of
+view", "Where I land"), publish **research only**: remove the opinion parts, keep everything sourced (including PM
+lessons backed by sources). Kush's own take belongs in a Learning Note.

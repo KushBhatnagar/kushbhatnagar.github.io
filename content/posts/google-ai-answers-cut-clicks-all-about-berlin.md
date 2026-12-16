@@ -11,7 +11,7 @@ description: "Google AI Overviews and lost clicks: what the 40% figure really me
 source: "Google's AI Overviews cut clicks to websites by 40%"
 source_url: https://revscope.co/blog/search-seo-geo-2026/
 researched: 2026-11-19
-digest: ""
+digest: "/tech-digest/2026-11-19/"
 anthropic_disclosure: false
 ---
 
