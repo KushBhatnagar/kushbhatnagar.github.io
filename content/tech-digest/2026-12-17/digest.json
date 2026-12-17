@@ -1,0 +1,595 @@
+{
+  "issue": {
+    "name": "Digital Dhaba",
+    "subtitle": "Tech Digest",
+    "tagline": "Your quick roadside stop for the week in tech.",
+    "publisher": "Blogs by Kush",
+    "publisherUrl": "https://blogsbykush.com/",
+    "publisherIcon": "https://blogsbykush.com/android-chrome-192x192.png",
+    "heroImage": "assets/digital-dhaba-hero.jpg",
+    "heroAlt": "A kid in glasses reading the Digital Dhaba newspaper beside chai, samosas, tech books and a laptop",
+    "signoff": "That's the week. Chai's on us next week.",
+    "title": "Tech Digest",
+    "date": "December 17, 2026",
+    "dek": "The last 7 days in tech, AI & LLMs",
+    "count": "29 stories from 24 sources"
+  },
+  "topStories": [
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "OpenAI's new flagship claims the top Terminal-Bench 4.1 score at a fraction of rival models' cost per task, and is the first to process sound and video motion directly."
+    },
+    {
+      "title": "A call to protect open-weight AI",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "summary": "The TRACE Act would require platforms to log who uploads or downloads designated foreign-origin AI models, and a petition now asks Congress to reject it."
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "summary": "GitHub kept one-time sponsorships as \"fees\" for two years, then confirmed the bug and repaid affected maintainers after the post blew up."
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "summary": "Hotd0g is a sandbox escape affecting iOS 15.0 through 27.3 RC, built on a missing access check in a Shortcuts daemon."
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "summary": "The shadow library says it is locked out of its servers after an apparent enforcement action, with its data mostly backed up by volunteers."
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "type": "articles",
+      "items": [
+        {
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "source": "openai.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "OpenAI says Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task. It can process audio and video motion directly rather than via transcripts or frames. ChatGPT Plus, Pro and Business usage rises 3x over GPT-6.2 Astra, and API serving is 25% faster."
+            }
+          ],
+          "hn": {
+            "points": "1777",
+            "url": "https://news.ycombinator.com/item?id=50857431",
+            "comments": "1009"
+          },
+          "alsoIn": [
+            "Simon Willison",
+            "OpenAI News"
+          ]
+        },
+        {
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "source": "api-docs.deepseek.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "DeepSeek's updated Flash model, trained jointly on Nvidia GPUs and Ascend 950DT chips, posts gains such as 61.1 on Terminal Bench 4.1 and 83.3 on OSWorld V2.1 (an 82-question offline subset). It focuses on autonomous computer use and uses parallel tool calls to cut task time. API usage and pricing are unchanged."
+            }
+          ],
+          "hn": {
+            "points": "2359",
+            "url": "https://news.ycombinator.com/item?id=50889013",
+            "comments": "1009"
+          }
+        },
+        {
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "source": "openai.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Skydive lets ChatGPT's macOS app see your screen and operate your apps by voice or typing, at over 10x the speed of earlier ChatGPT computer use. You can watch, redirect or stop it at any time. It's rolling out to Pro users outside the EEA, UK and Switzerland, and to Business Premium users globally, with Windows coming."
+            }
+          ],
+          "hn": {
+            "points": "1689",
+            "url": "https://news.ycombinator.com/item?id=50895017",
+            "comments": "1476"
+          },
+          "alsoIn": [
+            "OpenAI News"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research Papers",
+      "type": "papers",
+      "items": [
+        {
+          "title": "360°-JEPA: Latent Prediction Is All You Need",
+          "url": "https://huggingface.co/papers/2612.22573",
+          "source": "arXiv",
+          "body": [],
+          "upvotes": "223",
+          "arxiv": "https://arxiv.org/abs/2612.22573",
+          "inShort": "The authors adapt unmodified pretrained visual encoders to 360° panoramas by having them predict momentum-teacher representations along matching physical viewing rays across rotated views. One pass over 85k unlabeled panoramas takes 1.5 GPU-hours.",
+          "whyItMatters": "Polar semantic retention more than doubles and depth accuracy rises over 10 points on DINOv3-L, and rotated segmentation improves on 15 of 16 backbones."
+        },
+        {
+          "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "url": "https://huggingface.co/papers/2612.18501",
+          "source": "OpenRSI-Physics",
+          "body": [],
+          "upvotes": "148",
+          "arxiv": "https://arxiv.org/abs/2612.18501",
+          "code": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+          "stars": "10",
+          "inShort": "A benchmark of 50 physics research tasks, 41 of them open problems, each with a programmatic verifier. The authors ran 20 model-harness setups through 1,200 six-hour autonomous runs.",
+          "whyItMatters": "Agents beat the established references on 30 of the 41 open problems and produced 35 new verified results, including optimal distances for seven quantum error-correcting code-table entries."
+        },
+        {
+          "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "url": "https://huggingface.co/papers/2612.15631",
+          "source": "Qwen",
+          "body": [],
+          "upvotes": "91",
+          "arxiv": "https://arxiv.org/abs/2612.15631",
+          "code": "https://github.com/QwenLM/Qwen-SVG",
+          "stars": "3420",
+          "inShort": "Qwen-SVG treats text, images, video and audio as one code-generation problem. Audio is stored as quantized cosine coefficients that a JavaScript renderer turns into a waveform.",
+          "whyItMatters": "Code exposes explicit, editable parameters, and the authors show the single formulation working across nine tasks."
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & Engineering",
+      "type": "articles",
+      "items": [
+        {
+          "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+          "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+          "source": "hyperknot.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "OpenFreeMap's maintainer found GitHub had booked one-time sponsorships as fees and never paid them out, about $5,482 since September 2024. After the post went viral, GitHub confirmed and fixed the bug, repaid the money, and says fewer than 20 maintainers were affected. A follow-up says a separate payout-delay bug persists."
+            }
+          ],
+          "hn": {
+            "points": "3114",
+            "url": "https://news.ycombinator.com/item?id=50837118",
+            "comments": "897"
+          }
+        },
+        {
+          "title": "Unpatched critical vulnerabilities in orjson",
+          "url": "https://blog.trailofits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+          "source": "blog.trailofbits.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Trail of Bits and OpenAI independently found flaws in the popular Python JSON library: code execution when serializing untrusted data, and a cache-poisoning bug when parsing. The maintainer never responded, so there's no patched release, and versions back to 3.10.6 are affected. Trail of Bits recommends the standard json module, jiter, or its temporary meteorjson fork."
+            }
+          ],
+          "hn": {
+            "points": "285",
+            "url": "https://news.ycombinator.com/item?id=50837317",
+            "comments": "61"
+          },
+          "alsoIn": [
+            "Simon Willison"
+          ]
+        },
+        {
+          "title": "Linux for M4 Macs with Vulkan 1.4",
+          "url": "https://gravitylinux.org/blog/m4-release/",
+          "source": "gravitylinux.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "Gravity Linux released an alpha for all M4-class Macs and the MacBook Neo, with KDE, GNOME or Sway. Vulkan 1.4 and D3D12 support enable AAA gaming, such as Elden Ring at roughly 40–45fps at 1080p on an M4 Mac mini. Known gaps include the fingerprint reader and flaky HDR."
+            }
+          ],
+          "hn": {
+            "points": "665",
+            "url": "https://news.ycombinator.com/item?id=50880229",
+            "comments": "347"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Cloud & Infra",
+      "type": "articles",
+      "items": [
+        {
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Nvidia's CEO admitted affairs, including with Megaspeed executive Alice Huang, whom U.S. officials believe is a Chinese spy. Megaspeed reportedly bought $4.8B of Nvidia chips and is under a Justice Department investigation. Huang was ousted, then reinstated after Trump's intervention, and on December 16 disclosed more affairs to Congress."
+            }
+          ]
+        },
+        {
+          "title": "Training the next Olmo with Google Cloud TPUs",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "source": "Hugging Face Blog",
+          "body": [
+            {
+              "type": "p",
+              "text": "Ai2 previewed its next Olmo, a mixture-of-experts model with 72.6B total and 4.1B active parameters, pretrained on 14T tokens in 17.8 days on 3,072 TPU v4 chips. Preliminary evals match or beat Olmo 3 32B with roughly 70% less training compute. Post-training is still underway."
+            }
+          ]
+        },
+        {
+          "title": "Introducing Cloud Workload Security",
+          "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+          "source": "Cloudflare Blog",
+          "body": [
+            {
+              "type": "p",
+              "text": "Now in beta, Cloudflare's proxy runs in your environment and checks AWS, Google Cloud and Cloudflare API calls against your policies before they execute. Risky requests, like making a database publicly accessible, are blocked and the developer gets feedback to fix the code. Event data can be forwarded to SIEMs such as Splunk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Startups & Funding",
+      "type": "articles",
+      "items": [
+        {
+          "title": "DeepSeek weighs $250B IPO, filing by February",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "source": "reuters.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Reuters, citing people familiar, reports DeepSeek is considering an IPO at about a $250B valuation, with a filing as early as February."
+            }
+          ],
+          "hn": {
+            "points": "483",
+            "url": "https://news.ycombinator.com/item?id=50836838",
+            "comments": "455"
+          }
+        },
+        {
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Cyera's valuation rose to $20B, up from $12B in June, in a round led by Cyberstarts. Its Omni platform monitors and approves agent actions in real time, deciding whether an agent may act on a given piece of data."
+            }
+          ]
+        },
+        {
+          "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "source": "TechCrunch",
+          "body": [
+            {
+              "type": "p",
+              "text": "Ramp is raising $3B in new shares at a $78B valuation, its third round this year, led by Coatue. It expects $2.5B in annualized revenue by the end of 2026 and will put the money into AI tools like its model router and coding agent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Hotd0g is a sandbox escape for iOS 15.0 through 27.3 RC. It abuses a Shortcuts service method that resolves file bookmarks without the access check its sibling methods use, then chains a PhotosFileProvider bug. That grants read/write access to mobile-owned Containers, Media and Library, excluding Keychain, TCC and live Health."
+            }
+          ],
+          "hn": {
+            "points": "2478",
+            "url": "https://news.ycombinator.com/item?id=50906571",
+            "comments": "1253"
+          }
+        },
+        {
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "source": "krebsonsecurity.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "The FBI is warning about ARTEX, an autonomous AI pentesting tool whose developer pulled it in October after it had already been forked widely. It chains small misconfigurations and exposed credentials, especially on neglected partner and legacy systems. Krebs argues the success comes from long-ignored tech debt, not new zero-days."
+            }
+          ],
+          "hn": {
+            "points": "500",
+            "url": "https://news.ycombinator.com/item?id=50914441",
+            "comments": "288"
+          },
+          "alsoIn": [
+            "Krebs on Security"
+          ]
+        },
+        {
+          "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+          "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+          "source": "redis.io",
+          "body": [
+            {
+              "type": "p",
+              "text": "Redis confirmed an intrusion into its development systems that exposed 8.4 MB of backups from 26 customer databases."
+            }
+          ],
+          "hn": {
+            "points": "242",
+            "url": "https://news.ycombinator.com/item?id=50923985",
+            "comments": "71"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Other Tech",
+      "type": "articles",
+      "items": [
+        {
+          "title": "We call upon Congress to protect open source and open-weight A.I.",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "source": "openintelligence.foundation",
+          "body": [
+            {
+              "type": "p",
+              "text": "A public petition targets the bipartisan TRACE Act (H.R. 11301), which would make platforms collect identifying information from people uploading or downloading designated foreign-origin AI models and keep records. Signers argue this raises First Amendment problems and favors big companies."
+            }
+          ],
+          "hn": {
+            "points": "1166",
+            "url": "https://news.ycombinator.com/item?id=50913048",
+            "comments": "393"
+          }
+        },
+        {
+          "title": "The end of Anna's Archive",
+          "url": "https://annas-archive.gl/",
+          "source": "annas-archive.gl",
+          "body": [
+            {
+              "type": "p",
+              "text": "The team says an apparent enforcement action locked them out of their servers and most donations, which likely ends the project. Volunteers and a few companies hold most of the data, and remaining savings go toward long-term preservation. Donations can't be refunded, and only messages signed with their PGP key are official."
+            }
+          ],
+          "hn": {
+            "points": "2179",
+            "url": "https://news.ycombinator.com/item?id=50924202",
+            "comments": "502"
+          }
+        },
+        {
+          "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+          "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+          "source": "blog.cloudflare.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "From January 9, 2027, Cloudflare will stop answering 1.1.1.1 requests from Belgian IP addresses. A Brussels court ordered public DNS resolvers to block piracy sites, with €100,000 daily penalties. Cloudflare is appealing and says Quad9 made a similar exit from France."
+            }
+          ],
+          "hn": {
+            "points": "1216",
+            "url": "https://news.ycombinator.com/item?id=50836021",
+            "comments": "735"
+          },
+          "alsoIn": [
+            "Cloudflare Blog"
+          ]
+        }
+      ]
+    }
+  ],
+  "quickHits": [
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google says it helped researchers uncover zero-day vulnerabilities in critical systems.",
+      "via": null
+    },
+    {
+      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
+      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
+      "summary": "A new record for state-backed crypto theft.",
+      "via": null
+    },
+    {
+      "title": "Cognition acquires Zellic",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "summary": "The Devin maker's second cybersecurity acquisition in two months.",
+      "via": null
+    },
+    {
+      "title": "OpenAI proposed a dedicated US AI regulator and an international counterpart",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+      "summary": "via The Neuron",
+      "via": null
+    },
+    {
+      "title": "Perplexity raised new funding at a $35B valuation",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Nvidia is a substantial backer.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"
+      }
+    },
+    {
+      "title": "Meta planned to scan up to 20M books for AI training",
+      "url": "https://thenextweb.com/news/meta-project-vellum-book-scanning-politico",
+      "summary": "Politico reported the plan involves cutting off the books' spines.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"
+      }
+    },
+    {
+      "title": "Kodiak began driverless runs hauling Ikea freight",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "One truck runs daily between Dallas and Houston.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/openai-s-new-skydive-runs-your-mac"
+      }
+    },
+    {
+      "title": "UK AI Security Institute: Kimi K3.1 Pro performed comparably to Claude Mythos 5 in cyber tests",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "The downloadable Moonshot model matched Anthropic's in simulated cybersecurity tests.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/open-weight-models-took-62-of-ai-traffic"
+      }
+    }
+  ],
+  "tips": [
+    {
+      "title": "Give your AI agent a stop button",
+      "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Before handing an agent a task, say which actions it can take alone, such as researching and drafting, and which need your approval, such as sending, publishing, spending or deleting. This helps most when the agent has real permissions, like email access."
+        },
+        {
+          "type": "prompt",
+          "text": "Help me with [task]. You may research, analyze information, and prepare drafts independently. Ask for my explicit approval before sending messages, publishing content, spending money, deleting files, or modifying external systems. Show me your results, supporting sources, and any uncertainties before proceeding."
+        },
+        {
+          "type": "li",
+          "label": "Why it works",
+          "text": "A prompt states your intent, and where possible, matching software permissions enforce it."
+        }
+      ],
+      "byline": "via The Neuron"
+    }
+  ],
+  "weekend": [
+    {
+      "title": "30 Months on the Exponential (in Charts)",
+      "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "This post looks back over the 30 months between the author's two AI books to gauge progress, using charts made with AI. How those charts got made, in the agentic era rather than by guiding a chatbot step by step, is itself part of the evidence."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "One way to see how far AI has come is to compare how you used it two years ago with how you use it now."
+        }
+      ],
+      "byline": "One Useful Thing · post · 2026"
+    },
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Willison discusses how coding agents have changed software engineering over the past year. He argues experienced engineers still matter for knowing what's possible to build, what's worth building, and what the trade-offs are."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "As writing code gets cheaper, judgment about what to build becomes the scarcer skill."
+        }
+      ],
+      "byline": "Simon Willison · podcast · 2026"
+    },
+    {
+      "title": "Responding to objections to recursive self-improvement",
+      "url": "https://www.dwarkesh.com/p/rsiobjections",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Dwarkesh Patel and his general manager work through the strongest objections to his earlier claim that recursive self-improvement will bring superintelligence by 2030. It's a useful model of testing a bold forecast against its best counterarguments."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Judge a prediction by how it holds up against its strongest objections, not just its supporting case."
+        }
+      ],
+      "byline": "Dwarkesh Podcast · podcast · 2026"
+    }
+  ],
+  "newsletters": [
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "Building AI agents with Angie Jones",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "note": "~95% AI adoption barely moved shipping speed at Block"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "One dev, a new language, three months: the story of Exact",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "note": "an \"AI-native\" language built almost solo"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "How Harbor Became the Standard for AI Agent Evals",
+      "url": "https://latent.space/p/harbor/",
+      "note": "from Terminal-Bench to the agent-eval standard"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine",
+      "url": "https://latent.space/p/lovable/",
+      "note": "running 100 coding agents on one problem"
+    },
+    {
+      "publication": "Interconnects",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "note": "questioning the standard open-model adoption number"
+    },
+    {
+      "publication": "Ahead of AI",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "note": "where modern LLM architecture ideas came from"
+    },
+    {
+      "publication": "The Neuron",
+      "title": "Anthropic has 43,000 AI agents at work",
+      "url": "https://www.theneurondaily.com/p/anthropic-has-43-000-ai-agents-at-work",
+      "note": "agents at scale, plus OpenAI's regulator proposal"
+    },
+    {
+      "publication": "The Rundown AI",
+      "title": "Google gives music its own Nano Banana",
+      "url": "https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana",
+      "note": "new AI music generation from Google"
+    },
+    {
+      "publication": "TLDR AI",
+      "title": "Gemini Decision 2, Lyria 4, Beal proof",
+      "url": "https://tldr.tech/ai/2026-12-16",
+      "note": "daily AI roundup"
+    }
+  ]
+}
