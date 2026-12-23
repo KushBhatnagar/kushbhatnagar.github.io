@@ -1,0 +1,493 @@
+{
+  "issue": {
+    "name": "Digital Dhaba",
+    "subtitle": "Tech Digest",
+    "tagline": "Your quick roadside stop for the week in tech.",
+    "publisher": "Blogs by Kush",
+    "publisherUrl": "https://blogsbykush.com/",
+    "publisherIcon": "https://blogsbykush.com/android-chrome-192x192.png",
+    "heroImage": "assets/digital-dhaba-hero.jpg",
+    "heroAlt": "A kid in glasses reading the Digital Dhaba newspaper beside chai, samosas, tech books and a laptop",
+    "signoff": "That's the week. Chai's on us next week.",
+    "title": "Tech Digest",
+    "date": "December 24, 2026",
+    "dek": "The last 7 days in tech, AI & LLMs",
+    "count": "22 stories from 24 sources"
+  },
+  "topStories": [
+    {
+      "title": "Anthropic's research limits spark a developer revolt",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "Plans to block public users from LLM pretraining research drew cancellations, crawler blocks and a license that excludes the company."
+    },
+    {
+      "title": "SpaceX catches both halves of Starship",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summary": "Flight 16 delivered the first full recovery of an orbital rocket, a milestone for reusability."
+    },
+    {
+      "title": "Canada passes Bill C-22",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "The lawful access law allows secret surveillance orders to service providers, and privacy advocates expect a court challenge."
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 arrive",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "Anthropic's new models keep their predecessors' prices, though the research restrictions overshadowed the launch."
+    },
+    {
+      "title": "\"Dirty Wrap\" gives local users root on Linux",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "The flaw affects kernels dating back to 2018, so patch now."
+    }
+  ],
+  "sections": [
+    {
+      "title": "AI & LLMs",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Anthropic's AI-research restrictions trigger a backlash",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "source": "twitter.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Anthropic announced that, starting with its next Opus model, it will block public users from LLM pretraining research and cap released models' AI R&D abilities. Critics object that its internal models stay uncapped, raising concerns about who gets to do frontier research."
+            },
+            {
+              "type": "li",
+              "label": "License",
+              "text": "MITNC grants MIT-style rights to everyone except Anthropic, and a tracker reports 7,500 repos adopted it in 48 hours."
+            },
+            {
+              "type": "li",
+              "label": "Users",
+              "text": "One heavy subscriber publicly quit, while another project offers ways to block Anthropic's traffic."
+            }
+          ],
+          "hn": {
+            "points": "2941",
+            "url": "https://news.ycombinator.com/item?id=50965083",
+            "comments": "969"
+          }
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "source": "anthropic.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Both models cost the same as their predecessors and appear to be major upgrades, with doubled usage limits and a free reset for subscribers over the holidays. One early review found great code but weak product and design taste."
+            }
+          ],
+          "hn": {
+            "points": "1290",
+            "url": "https://news.ycombinator.com/item?id=50995718",
+            "comments": "1394"
+          }
+        },
+        {
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "mistral.ai",
+          "body": [
+            {
+              "type": "p",
+              "text": "Mistral and NVIDIA released preview open-weight models: Nano (95B parameters, 7B active) and Flash (422B, 24B active). API prices per million input/output tokens are $0.105/$0.30 and $0.21/$0.60, and Mistral claims strong efficiency and cyber-defense results, making them candidates for self-hosting."
+            }
+          ],
+          "hn": {
+            "points": "1700",
+            "url": "https://news.ycombinator.com/item?id=50940325",
+            "comments": "400"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Research Papers",
+      "type": "papers",
+      "items": [
+        {
+          "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+          "url": "https://huggingface.co/papers/2612.21936",
+          "source": "Beijing Academy of Artificial Intelligence",
+          "body": [],
+          "upvotes": "263",
+          "arxiv": "https://arxiv.org/abs/2612.21936",
+          "inShort": "A benchmark of 21.6K paired hazardous and safe tasks tests whether robot behavior could harm people, not just whether it obeys physical limits.",
+          "whyItMatters": "Tests of 23 models found widespread safety deficiencies, an important warning before real-world deployment."
+        },
+        {
+          "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "url": "https://huggingface.co/papers/2612.34628",
+          "source": "Microsoft Research",
+          "body": [],
+          "upvotes": "201",
+          "arxiv": "https://arxiv.org/abs/2612.34628",
+          "inShort": "Every agent in the team can decide when members join, pause or leave, and can edit shared context, with no single orchestrator.",
+          "whyItMatters": "On ProgramBench it beat 32-agent teams by 8.9 points at 43% lower cost, suggesting how agents are organized matters as much as how many there are."
+        },
+        {
+          "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "url": "https://huggingface.co/papers/2612.18102",
+          "source": "Tsinghua University",
+          "body": [],
+          "upvotes": "166",
+          "arxiv": "https://arxiv.org/abs/2612.18102",
+          "code": "https://github.com/cyberplayground-bench/cyberplayground",
+          "stars": "82",
+          "inShort": "Researchers planted 501 new, realistic vulnerabilities across 90 open-source projects to study how AI agents audit code.",
+          "whyItMatters": "The best of nine frontier models reached only 61.7% verified recall, leaving plenty of bugs unfound."
+        }
+      ]
+    },
+    {
+      "title": "Dev Tools & Engineering",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Linux on Apple Silicon, M1 to M6",
+          "url": "https://aurorasilicon.org/",
+          "source": "aurorasilicon.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "Aurora Silicon's beta installs distributions including Fedora, Debian, Arch, NixOS and Omarchy on Apple Silicon Macs and the MacBook Neo, with adapted drivers for display, speakers and Wi-Fi. The project is also developing drivers to run Windows directly on these machines."
+            }
+          ],
+          "hn": {
+            "points": "865",
+            "url": "https://news.ycombinator.com/item?id=51006486",
+            "comments": "720"
+          }
+        },
+        {
+          "title": "The Blood programming language",
+          "url": "https://github.com/anomalyco/blood",
+          "source": "github.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Blood is a new systems language targeting native code and WebAssembly, with compile-time ownership checks, no garbage collector and built-in testing tools. It is early pre-alpha, with known ownership-checker gaps and unaudited cryptography, so keep it out of production."
+            }
+          ],
+          "hn": {
+            "points": "597",
+            "url": "https://news.ycombinator.com/item?id=51013015",
+            "comments": "309"
+          }
+        },
+        {
+          "title": "TypeScript's Content Mapper API",
+          "url": "https://colinhacks.com/essays/typescript-content-mappers",
+          "source": "colinhacks.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "TypeScript 7.1 adds a first-party compiler plugin system that lets projects type-check imports of files such as .sql, .toml and .vue. It could replace many code-generation watchers and wrapper compilers, with types updating on save."
+            }
+          ],
+          "hn": {
+            "points": "581",
+            "url": "https://news.ycombinator.com/item?id=50974454",
+            "comments": "154"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "type": "articles",
+      "items": [
+        {
+          "title": "\"Dirty Wrap\" Linux privilege escalation",
+          "url": "https://seclists.org/oss-sec/2026/q4/1214",
+          "source": "seclists.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "A bug in the kernel's TLS module lets any unprivileged user gain root, and public exploit code exists. Stable kernels 6.1.195, 6.6.165, 6.12.122, 6.18.68 and 7.3.9 fix it."
+            },
+            {
+              "type": "li",
+              "label": "Until patched",
+              "text": "Block the tls module from loading and unload it. Blacklisting alone is not enough."
+            }
+          ],
+          "hn": {
+            "points": "669",
+            "url": "https://news.ycombinator.com/item?id=50928210",
+            "comments": "293"
+          }
+        },
+        {
+          "title": "Redis confirms GitHub breach",
+          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+          "source": "knoxcall.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "Attackers used two engineers' stolen GitHub tokens to push secret-dumping workflows, exposing an environment that held the APT package signing key. Redis rotated the key and reports no tampered releases, but installs pinned to the old key will fail to update."
+            }
+          ],
+          "hn": {
+            "points": "359",
+            "url": "https://news.ycombinator.com/item?id=50957204",
+            "comments": "140"
+          }
+        },
+        {
+          "title": "UK tax agency never told 8.5M people about data theft",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "source": "therecord.media",
+          "body": [
+            {
+              "type": "p",
+              "text": "Hackers exploited a long-unpatched server flaw at HMRC in 2023 and stole callers' names and addresses. The data watchdog says the breach could have been avoided, and those affected still haven't been told, leaving them less able to spot related phishing."
+            }
+          ],
+          "hn": {
+            "points": "543",
+            "url": "https://news.ycombinator.com/item?id=50955223",
+            "comments": "103"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Other Tech",
+      "type": "articles",
+      "items": [
+        {
+          "title": "Starship caught, twice",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+          "source": "space.com",
+          "body": [
+            {
+              "type": "p",
+              "text": "SpaceX caught the Super Heavy booster and then, a day later, the upper stage in the launch tower's arms after deploying 24 Starlink satellites. Both are to be reflown, a key step toward full rocket reusability."
+            }
+          ],
+          "hn": {
+            "points": "1668",
+            "url": "https://news.ycombinator.com/item?id=51012156",
+            "comments": "994"
+          },
+          "alsoIn": [
+            "spacex.com"
+          ]
+        },
+        {
+          "title": "Canada's Bill C-22 passes",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "source": "openmedia.org",
+          "body": [
+            {
+              "type": "p",
+              "text": "The law lets the government secretly order providers to build surveillance capabilities and retain user metadata for up to six months. The House rejected an explicit ban on orders that weaken encryption, and some companies are reportedly leaving."
+            }
+          ],
+          "hn": {
+            "points": "1660",
+            "url": "https://news.ycombinator.com/item?id=50936183",
+            "comments": "484"
+          }
+        }
+      ]
+    }
+  ],
+  "quickHits": [
+    {
+      "title": "Mistral Discovery",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Mistral launched a research team focused on scientific discovery with open models and tools.",
+      "via": null
+    },
+    {
+      "title": "States sue AI companies",
+      "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+      "summary": "Four U.S. states are seeking independent safety oversight and a pause on specified high-risk model development.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/google-s-cyber-ai-found-100-zero-days-in-48-hours"
+      }
+    },
+    {
+      "title": "Chip export controls advance",
+      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+      "summary": "The U.S. Senate passed tighter AI chip export rules, which still need House approval and the president's signature.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/current-november-19-2026-template-duplicate-dont-replace-be49814d43b43f78"
+      }
+    },
+    {
+      "title": "EU to review NVIDIA's Hugging Face bid",
+      "url": "https://www.cna.org.cy/en/press_releases/article/11387677/press-release-european-commission",
+      "summary": "The European Commission agreed to handle it as a single EU review.",
+      "via": {
+        "name": "The Neuron",
+        "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model"
+      }
+    },
+    {
+      "title": "GPT-6.2 Cyber",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "summary": "OpenAI's new model for vulnerability research and reverse engineering is available in early access.",
+      "via": null
+    },
+    {
+      "title": "AI-driven attacks strain responders",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "Cloudflare reports a 3,000% jump in cyberattack response calls in December.",
+      "via": null
+    },
+    {
+      "title": "Gemini chat titles exposed",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "A writeup describes getting a live feed of other users' Gemini chat titles.",
+      "via": null
+    },
+    {
+      "title": "Keycloak account takeover flaw",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "An authentication bypass vulnerability has been disclosed in the widely discussed CVE-2026-127227.",
+      "via": null
+    }
+  ],
+  "tips": [
+    {
+      "title": "Check if AI turned a suggestion into a decision",
+      "url": "https://www.theneurondaily.com/p/anthropic-limits-claudes-help-building-ai-for-others",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Before sharing AI-generated meeting notes, give your assistant both the summary and the original transcript and have it check every decision. This helps catch cases where \"we could ship Friday\" became \"we're shipping Friday.\""
+        },
+        {
+          "type": "prompt",
+          "text": "Check every decision in the meeting summary against the transcript. Label each one Decided, Proposed, or Unclear. Quote the exact line that supports each label. Flag any owner or deadline the summary added without support."
+        },
+        {
+          "type": "li",
+          "label": "Why it works",
+          "text": "The quoted lines let you verify anything that assigns work or commits the team to a date."
+        }
+      ],
+      "byline": "via The Neuron"
+    }
+  ],
+  "weekend": [
+    {
+      "title": "Inside the mind of a master procrastinator",
+      "url": "https://www.ted.com/talks/tim_urban_inside_the_mind_of_a_master_procrastinator",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Urban explains procrastination as a tussle between a rational decision-maker and a fun-seeking monkey, with a Panic Monster that shows up near deadlines. It's a funny, useful watch before making New Year plans."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Watch for important things with no deadline, such as health or relationships, because nothing will force you to start."
+        }
+      ],
+      "byline": "Tim Urban · Talk · 14 min · 2016"
+    },
+    {
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "The author filmed themselves typing on a bare countertop, and GPT-6.3 Astra worked out the text and animated it onto the video. The essay argues that tricks like this have implications far beyond what they first appear to do."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "Try handing AI raw material and a goal, and let it work out the method."
+        }
+      ],
+      "byline": "One Useful Thing · Essay · 2026"
+    },
+    {
+      "title": "Locating the source of a mysterious beep with Claude",
+      "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
+      "source": "",
+      "body": [
+        {
+          "type": "p",
+          "text": "Faced with an intermittent beep in a room full of boxes, Willison had Claude Code build a system that triangulates the sound using several devices. It's a charming example of custom software made for one household annoyance."
+        },
+        {
+          "type": "li",
+          "label": "Takeaway",
+          "text": "A small, personal problem can be worth describing to a coding assistant."
+        }
+      ],
+      "byline": "Simon Willison · Blog post · 2026"
+    }
+  ],
+  "newsletters": [
+    {
+      "publication": "Interconnects",
+      "title": "Anthropic's guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "note": "safety can't be solved by one lab"
+    },
+    {
+      "publication": "The Neuron",
+      "title": "200 AI agents built a model without training it",
+      "url": "https://www.theneurondaily.com/p/200-ai-agents-built-a-model",
+      "note": "agent swarms, plus unplugging for Christmas"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "note": "new ways of agentic coding"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "note": "codebases as sellable assets"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "Why did Outlook Email go down for 24 hours?",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "note": "major outages and the fight over open models"
+    },
+    {
+      "publication": "The Pragmatic Engineer",
+      "title": "Essay challenge winners, Part 2",
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "note": "software factories and veteran engineers' reflections"
+    },
+    {
+      "publication": "Ahead of AI",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "note": "a reader's question about coding skills"
+    },
+    {
+      "publication": "Latent Space",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "note": "the year in AI engineering"
+    },
+    {
+      "publication": "TLDR AI",
+      "title": "METR's Anthropic report, Mistral Discovery, Devin on iPhone",
+      "url": "https://tldr.tech/ai/2026-12-23",
+      "note": "evaluations, science and agent oversight"
+    }
+  ]
+}
